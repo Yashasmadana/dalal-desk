@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:23+05:30",
+ "updated": "2026-11-30T02:52+05:30",
  "issue": [
   "Issue 20",
   "Market close · Fri 27 Nov 2026"
@@ -8,7 +8,7 @@
   "Sellers in",
   "control."
  ],
- "deck": "Nifty closed at 25,607 (▼ 1.07%) and Sensex at 83,339 (▼ 1.17%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $91 a barrel and the rupee at 92.99 to the dollar.",
+ "deck": "Nifty closed at 25,607 (▼ 1.07%) and Sensex at 83,339 (▼ 1.17%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $91 a barrel and the rupee at 92.98 to the dollar.",
  "stats": [
   {
    "v": "83,339",
@@ -25,8 +25,8 @@
  ],
  "story": [
   "Of the 80 large stocks this page tracks, 23 rose and 57 fell. TECHM led the gainers (+100.00%), while SHRIRAMFIN fell the most (-3.99%). Bank Nifty ended ▼ 0.78%.",
-  "Across markets: Brent crude near $91 a barrel (-1.2% on the week), the rupee at 92.99 per dollar (weaker on the week), gold near $3,668 an ounce.",
-  "In the headlines: “Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be” (Livemint). “OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist” (Reuters).",
+  "Across markets: Brent crude near $91 a barrel (-1.2% on the week), the rupee at 92.98 per dollar (weaker on the week), gold near $3,668 an ounce.",
+  "In the headlines: “Oil, inflation and tariffs test Dalal Street’s nerve” (The Hans India). “OPEC+ fails to make progress on key 2027 decisions as rifts emerge” (Reuters).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
@@ -35,12 +35,12 @@
    "p": "Brent moved -1.2% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
   },
   {
-   "h": "Rupee 92.99",
-   "p": "The rupee is at 92.99 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.98",
+   "p": "The rupee is at 92.98 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist (Reuters)",
+   "p": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge (Reuters)",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5"
   }
  ]

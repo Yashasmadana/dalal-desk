@@ -1,137 +1,144 @@
 {
- "updated": "2026-11-29T14:22+05:30",
+ "updated": "2026-11-30T02:52+05:30",
  "pulse": {
-  "t": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be",
-  "s": "Livemint",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeEs1djFDRC1BWjhvYk0yYUdWZzNwQW9LS2s0VklTeGRyX1VRYjU3TXM5eXhrNzFtRWdadTNxVndIV1dtUjdUZXRKTElpMUtGeUphTmZGNEZZZ3JzSXlIUWY4NDh1NmMya21HRC1wOXRzdG1mQjZqWFFORGNJMG9zRUNNbTJlQUE4eHFUNUtJYmRjZ0VFdEttdXY4VkdDeTdrRkpxYVBZOUZ0SDFqWnJucVR2YU83Mm0zLTIyalBSY1pLZVl3eXBrWEFVZnYwQmhHZjlSaVhMbFRnRktOZ1NGR3l1T0tBcUc5eURNVHJicHdpTmhCbkwtR1lBSTlVcXBSRE84MkQ5QVZMX2EyN1HSAZMCQVVfeXFMUE1PRmdzbVl0aHUwcGdBcmJ1Mmx2NmdmR210eFFFb1NLNm5qeFRsWDhaakZRd3UwRlprcVhCM2o1S0NybkxTbDYyU281eUhjSTlqZVRjTkdNZkV4WU54WmMyQjA0TnNTVWhjUTNXTWhISzZBWXF2TzM4REcxQ29qWWV0V2NDZjNBdVB5ZDZvRHdGQ09NNmxpYnpkRkpZZk5KMFpSeDZtdDFIU3hhOEQwSmYtczdXYlo2TTdtTTlaVE9ENkNHY0RWSUZUZ2pGcjI3NmdIZHNLWk5ZMWlTRm45ZXE3TkN6bWFCZjlNUzRYY2hkRmpYOE5HdXdHaUdpNHlXMno3cFhCQjFBQTl3VUhJbk1xdXM?oc=5",
-  "ts": "2026-11-29T13:51:40+05:30"
+  "t": "Oil, inflation and tariffs test Dalal Street’s nerve",
+  "s": "The Hans India",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzhieVBtbmhZOVBoSnZ2WDM4Q2hIakh6ZVl6LVlzNlR0YWdRTjhQeklsTHgzeWpSSUlFbjJVQ0pObHZhbnhibVFPMGF6Zi13NkZCeDJHZ29VNTNUbHQzTzJlRzBIZWhIMDB5Tms0Vzg1cVB1cDJqS0Y5dUVZZFZPc0swR0Y4QTVZSjl0ekR5S0haVVVCWFdRdFFneWVFeUlvQ3VScFlwU2owVUNhTWxHa9IBtgFBVV95cUxNZFZ6OWdGMkQ0WWs1WlVlRVU5d1FIejZXSGdUT2VEN3JvQUJBNF9EcHhHX2l2QXQ3QndIUTd3UUF0YjBtT3hzOWdRZ3YwbHp1M3hvUDJ6LXg1em9mSjRBMzFRb2lILUY5NkRGeG9vc00zRjlTSndCRkdGdlR4b0pNZmNQVU8xRkYyRi16UExGUUlELVRGS2J4MElnQkxGTnQ5MXprMDN1NU1KZHRpWVM2S0NzWS1MQQ?oc=5",
+  "ts": "2026-11-30T00:09:34+05:30"
  },
  "news": [
   {
    "c": "Markets",
-   "t": "Broader indices outperform but APL Apollo Tubes, Ashok Leyland, Havells India tumble up to 29%",
-   "s": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQi1DbU40bEJDTDRScTRCQXZxdjNtRDNSMFZ2Z3BjTWxmeWRQNUd0ZzdBOTBKdGFpbzdWUTY4YXVzQmxIMENwbWdaZmdFRENza1ItUmhabktaWkVXaUZ5VFVPQ1p4VmgxMTZKYkExZDZnTHlBeUJVWUxXQUhBNGRlekRXMGxCcnZmd2RSa1R4N3doeXFQZEw4czBacHBCWmtaSTVwQW96eUZOVVlSbXlfVlZIVGhDTE1MYmhHNHVwekVud3VkOGMxMUpHUkUwbEtyOUQxVDlFa21VM0RWcXVDakswajY2MDNMd0t0NQ?oc=5",
-   "ts": "2026-11-29T12:02:05+05:30"
+   "t": "Oil, inflation and tariffs test Dalal Street’s nerve",
+   "s": "The Hans India",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzhieVBtbmhZOVBoSnZ2WDM4Q2hIakh6ZVl6LVlzNlR0YWdRTjhQeklsTHgzeWpSSUlFbjJVQ0pObHZhbnhibVFPMGF6Zi13NkZCeDJHZ29VNTNUbHQzTzJlRzBIZWhIMDB5Tms0Vzg1cVB1cDJqS0Y5dUVZZFZPc0swR0Y4QTVZSjl0ekR5S0haVVVCWFdRdFFneWVFeUlvQ3VScFlwU2owVUNhTWxHa9IBtgFBVV95cUxNZFZ6OWdGMkQ0WWs1WlVlRVU5d1FIejZXSGdUT2VEN3JvQUJBNF9EcHhHX2l2QXQ3QndIUTd3UUF0YjBtT3hzOWdRZ3YwbHp1M3hvUDJ6LXg1em9mSjRBMzFRb2lILUY5NkRGeG9vc00zRjlTSndCRkdGdlR4b0pNZmNQVU8xRkYyRi16UExGUUlELVRGS2J4MElnQkxGTnQ5MXprMDN1NU1KZHRpWVM2S0NzWS1MQQ?oc=5",
+   "ts": "2026-11-30T00:09:34+05:30"
   },
   {
    "c": "Markets",
-   "t": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
-   "s": "Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzB0VHRPbThoR3IyMk0tUm5OMkJDRGkxb2hDd0xDTktmc05Xa1hlelRvbzAteW52Y0NVWGZGc2pwbzJ2cldVUjhtSXA5dXVST3RYeGhlcERBdG0zYXJpb2QwTl83U0F6YkdaVlJfMHBmV3diaTFaY2JsVzFrZXBLQ2hRM0dlT255amQ2c3lPTHg5YUlQMFByS202TlI1aThaTjF4dFVNLVJucUxxWlZsaWNnaE9JckpXcGxEMWpESW1JenZkTUJGU2ZmTTV2VTRHeGJVcHBnSF8wblFUOVhqdDJkS3U?oc=5",
-   "ts": "2026-11-29T10:55:08+05:30"
+   "t": "Get set for a Santa Claus rally in Sensex, Nifty this week",
+   "s": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJ5eHk5OUtrTzlEMENLMG5BVGdTUC02Mk04cGZKSlctRzBQQVdWT0pzb3RvZkRTclVabG5vMWR0QmdJellJTHZpdkpmN3JxVEhuNmhaaXNSajlMYUl4SGplRzZkd1RGSXhQS21IUjNFeGFSdmhxU2ZfYndsTUFKUElGY3VVRzgxTlRkaDc0NXh4OE5DWmR0SWx4dnNXd29rUzZDZ2NEMU7SAa4BQVVfeXFMTlNFTnNQRGFldzlPTUttSmRxNXhadjdITnhBWWNXcW5IY29oRjVVMjJRcUtDUjlNTmVFMEZ0eHNVNV9JbldLaWYzMkppLW1ncFJORlh4NlNkX3NqWkhlUmZucEJqX2UxOUFRX3phenoydlE4YzlOQXZNZHAyYThPeXBUVDMzMmJQQ1RuMnByZVJBbnh1N0hoNVo2anVQb2RCSzNIVlhOaEpFZmFqRW1R?oc=5",
+   "ts": "2026-11-29T21:58:26+05:30"
   },
   {
    "c": "Markets",
-   "t": "Indian Stocks Slide as Sensex Falls 500 Points, Nifty Drops Below 25,250",
-   "s": "INDIA New England News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmNJd01YVlJRV3loM3ExU2lIa1YxZ3c2Z3FnQmlCOW5XQVY3NEpVd2U5SUI1MWJMakRGcVNfcXhsRC1IS0k5WjlheFZ3a21iRjJwYXpYZUt4cURYZzYzdVRkelpfLThZWVBGVkZqaWlTZWowNmRkX2lkbjFSeHhLVU5ieHFYSWxLSldISlo0WmNfeUFNQy1GbHNLVF9fQmNN?oc=5",
-   "ts": "2026-11-29T10:36:56+05:30"
+   "t": "Weekly Review: Profit-Booking and Rising Crude Oil Prices Weigh on Indian Stock Market",
+   "s": "Hindusthan Samachar English",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGF5Rkx5NmVQaXgzWTRKQWt6amhMaDk5ZC14VlE5UEYwRzdEQnc2RGY4LTI1NDdQZ0RGb21BNzRsc0Vjem9ETm0yNmc3R09JRUZjRDFHdi1oTHk2eE5BTU8wZHN4aXJQc19JU1BWcHZyQ0ZiZWw5MzdlRmE4WVVWNHQtQjM0VXRVeUQyMzg0TU4?oc=5",
+   "ts": "2026-11-29T19:40:53+05:30"
   },
   {
    "c": "Markets",
-   "t": "Share Market News: Nifty 50 Outlook & Prediction",
-   "s": "Liquide Blog",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVFNXRuVHI0eWp4NmNldnVrR0hWcmtyaXZhNXNWRFBmZUV4d1o4OXktTHljeFE0NDFYd3pMVnNnanRBdmRjaGE2b2RuUHJZX04yanIwVG90cl9ubkhRdU53MFYwM1pwc1RDZWktRlllVWRnei0xckU4aG5RWW1hUFVMUzFIRGdtcUJBek0zTTRfcUZyYXNDYQ?oc=5",
-   "ts": "2026-11-29T10:22:40+05:30"
+   "t": "Stocks to Watch On Nov 30: Tata Steel, Shriram Finance, E2E Networks, RailTel, TCS in Focus Tomorrow",
+   "s": "Goodreturns",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVmIwb2MteG9zS04zRGZxNDdpRHJLQW5mZnJNX3JWNWszRkk3NEtuVEl3eW5DY1ljTGk2NEtpS1ZEZVZYNEQxZGhzQkROSVRWanRHMV85X191UUp1c29WeUpweXR0YjJPQXdsVkVweWNSOHpnRTRORmRIVERyNzRHM2FrTm9sTzBzTERKWmdINHNGVkNIX1FhNFU5cjQ0TEZIbGFjeF92YWVVT19tNmhGVG5HRUlBZ0VoVmtTU05NN0U1WVkzeGZ3TXBoMmhMVnVfSk9FVlFHejJ5aEJRWW5SWlZWTXE1UG8?oc=5",
+   "ts": "2026-11-29T18:55:43+05:30"
   },
   {
    "c": "Markets",
-   "t": "Options traders turn cautious as Indian stocks lead global gains in Nov",
-   "s": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmlrbkhoZC1hV2doMzQxQzI3REhaaGgxQWxMZ00xMEthRVlOMThsNXVPLXBjYkhVbkY0S0oxWWJwU0VsbEVMSHk3WVUzMEN3ZEt5djFQUVBvZEd3a2lyRnZ3Zm9lQUEtMkNBTkx6UEZkU2ZUWHZyRmlqR1BzMmtoOENJbHpQQjNMQlZSMWtDbnBvMFk2dnVfMVFZVENCTnFmVWwtT3gzRDRnc29YRkZrdzRSQUZvRUNMbV9Ga1VOb19JZjlETHlpajA4dDZoVEw4VHc5a9IB2gFBVV95cUxQZy1UQWU3M242TVdabTU5OXlLd0pVV0tWVXlqREplV2xrQ3BsYTJGTnVUVUIxTW92STlBOWxxeGx3RnNSUUlyWm9xMVhVZEF1TjFFZUJreWcyRTdocXpwVDRVb2F2aGlob20zeE5wOXUwbzUwUWRwWi1yRlE2S0RyeWdHa2ZXX2xYeHl5NHdvS3JPbk5OME9vNXAxdkhiSkZnZ3M5Sll1ZjJhMk5TZHZLT0cxX1ZFSWNsTmJBWDlKSmthT1g4R2xXU3Q5ZWpMdS1LWGVZcF9NbVJWZw?oc=5",
-   "ts": "2026-11-29T09:25:46+05:30"
+   "t": "Ahead of market: 10 things that will decide stock market action on Monday",
+   "s": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXRjSlBFUFVCZHVnVlFkZWJrMmNsbkZKRGxtSU00U3lCVmFUZ1FvV3E2RUFDaE5QdHQyX1QxZlUtMXRaakxrN2h1QUdZOGFJV3ZYZlVld21OWUJkM0RZa0Y2R3lQdTYtTFVYdWRYUWpVQnB5eVBkY2N4N3p0WFYzdlE2R3RwNGh3eHoxQ1g4S2VCZGtUUGRZTllZcHA4MUFVcTgzbW8xYXdKcGZwLUNva3ptRURDTjlnWDhYZVZra29CcHhaQXJGMTJvdVJtT20wdDhYNkxPSUlIOFk2Nm9B0gHkAUFVX3lxTE1QcjY5cUFxTWc2djlQZ2dSSzJQZUxzeml4WTlpOUczQ0NOX2JuNUpma0g2VWZlQkwzeUJKWklMWXBycHRWMUpwVl9zblNZTkRyenk4SEZEbXpEc1gwRi1YaEI3YWlPSFJIOFBwTlNBWHhDQkdoUEZPQW9nZm9TNnVPWTg4Y0U5VlB2elQtaFpjQUJCUHhpUGdISE1CVTNONlNnbFlEWmttU29wOUF3V2lDVXNXM2xYLUJwcGNEUFREVE4zb2tSZTdnWDFXZTd2cnktOFVYbWlBc0ZqT2lsU3AwaXFIUA?oc=5",
+   "ts": "2026-11-29T16:43:48+05:30"
   },
   {
    "c": "Markets",
-   "t": "Sensex, Nifty Open Higher as IT Stocks Lead Gains Despite Weak Global Cues",
-   "s": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDZVUXVuQzRKY2xPemlPZXJLRWxzbWxYbW9BUXlXZkk2WHJRS21iZ1NRVG16bXJLYVhTZkl4S2M0OXpzbFJZYnhfanFwV2tiSUlTUjJhelZqWEt4YUxoeXZxd2taWGVwOWFkWV9NUWNuc1g0dThoR0FJRmttYUhfMHRNcVY1LWowTzRtZFd2cDZCSzRLVWViQVBsTkM5ODh4?oc=5",
-   "ts": "2026-11-29T09:18:14+05:30"
+   "t": "Stock Markets This Week: Trading Activity Of Foreign Investors, Oil, RBI Policy To Be Key Drivers",
+   "s": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUxhdTBUOE1ESURRSDhBbm5SVHBfNXR6bF9EakpPbzZuZ1dSa09SdEZuNkpKTnpweHBwdlZyVXFEQlBZRGc3NERoNmhzamJtZnk2cUJ0dGU5WDNyWkhBRVFnUU9Bb3FXQXp6THhqQlFEcXBOUFo5dHl3U2RMZHpUYmtNVElETUtkT1pfZmV6dHZEOERuLXhlMlFBcVpXLW1yaktKQUFsZnRvWlhYdW5QWXpMTkJKdU9JRnBjNjkyUTJWVjhhS0FiYmV0UzRwb01hLUo5RdIB3AFBVV95cUxPZXlmSmd0cWo5ZUd3X2hWako2ZzVYUHBhNTRjS1RQWVc3QXpRMVRRUmRMWDBMVnRtQ281YlRQZ0ttQ0l6TXhYSmN2VjRROUFqazJ5X0E0WlVoRTlDQWVCOEZlcGtrUmdrR0p3ODdLVWI2YV95M01TbXptUWd5czZqS0hRZXYxdmV4X2w2SFdYT29QMTVzZHlhXzZxNUhKbjRHcTExZURBNjRUQ21yNHJ0Y2p4ejhIUjcwNFgzV3lNTXdKSVlPdDloQzJSOUVFODZ3UG8wUm5jeDJDVjIw?oc=5",
+   "ts": "2026-11-29T16:32:29+05:30"
   },
   {
    "c": "War",
-   "t": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+   "t": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
    "s": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-   "ts": "2026-11-29T13:58:33+05:30"
+   "ts": "2026-11-30T00:43:52+05:30"
   },
   {
    "c": "War",
-   "t": "Iran’s Hormuz Blacklist Reaches 266 Vessels as 608 Ships Wait in Queue",
-   "s": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40Vk12eEg2Y1h3TjZPckxFLUxQR3VJdkpEc19sU3VxbXRQMDFZNUJFV1dqbWU0TG1EckFWYjB3NElfd0FtRDRsTExlZkN2RzhLRlI4TlE1Q1k1RUp5Q1VMSHNDYWlGaXZya1dybndERlZ1aDh1TVBxVm9sQy1iZlk?oc=5",
-   "ts": "2026-11-29T13:44:16+05:30"
+   "t": "OPEC+ to hold oil output targets steady in Q1 2027 amid Iran war and supply concerns | Hindustan Times",
+   "s": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWmVRWjNVRWJpdUFScmdZZk55VWtuZEJ0U3lpWUQtaXNNQ1RtSEVpTmp3UlJjYzJ1TGpFQkk3b3l3aWZpY2FNYjV4dW4tQUZCN0xfLUY0THhVTnFJV0VwWmN0cVduNUVMSklzaGFSWnhPZHZORVlVaXdGNGd1SVVzd2Y4YkpvVUZiaGVmTU5NY01jdC1IT1lfX29NVmUtQW4xODFLV1BsWUxqbTk2RkZOYkVZWjhULWxQcnJycTlqT2pjSEFHcVV4RklXM01rbVdzZUUyRmQ4XzJONlgzR1dPLXlkZFdBX3p1TnfSAe8BQVVfeXFMT0Fla3pmVmVENmd2RWJmZWwtNlF6UEVLeTlYRlBvN0dHTnQ3U1NJUDBWUXgyYk5HUHF4TkR5NGl6ZWVPQndRbGkyUHczS1dSSTNmR0ZTemd4S1RVLXJFRi1kcHpXQWdFRXVEbDJVWlcwVDNzU19sbk9TZG9IaHZLSXV3bjUtQmxJRnZFcWFKSVN3cnU4YTk2TTE0OEVLdV9SZG1TbkdEUzhFWFZPYktxQ2FiVmpjdm5jSDZoQXdMYU9TU2dSTlJuRGVETmRaR1E2QkF0NWgwcko0bzJ6NWxlX182UHBzbTZ1MVNCZHo4Rjg?oc=5",
+   "ts": "2026-11-29T23:33:13+05:30"
   },
   {
    "c": "War",
-   "t": "ET Now Live TV: Business News Live TV Online, Finance & Market News Live Streaming",
-   "s": "ET Now",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvd2FadGE2UE41MGZPci1jSGJhcFNzbUhJd0FRblJGLTA0OEVRUE1sMW1LTlNxV2M1X0MxTTRXVVQwOGNURmpPadIBTkFVX3lxTE1Zb0xqWlh3RkdWaktyM3Njem8wZFB4VFAtd0tuQklxeGM0cXI4VWVmaWVDb2hma2NNVldvUW1FM29oUFZrcElNdjVZZDZTUQ?oc=5",
-   "ts": "2026-11-29T13:40:06+05:30"
+   "t": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June",
+   "s": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQX3RYU25ZM1hSZlZrTUhpMHZvMUI2MVBnMW5DUW5TTHBISU04NENzdkwxOWFtR2tkYUZLN3hxLWM4MlNWZTFMX0VzMjRkNTVuOHlGbUhRaFVtdW1teHRSeFJveExWQjV0U0VpMXZjd0JvNXVxMzctbVBPLXJTd3ZFcW9mWWJpcVJ3N00xTEFMSk5hTEdMVzYtbmhWTGFmV0I5NnZQTnNzd3c5THRwWk5fM1VSRWRiaFd4NFgwS2VPeXJJLVU3eHoxbU1FTENnZVJGSlVqM1FhLU9UbG0wVUlPYVpMcU5QNnJMeG9ycW5IOEtWeEllT2xDc2ZRSG1aMm9WRFYtTnE5YnNNQdIBjwJBVV95cUxOMzc1MUdmTlY5TEdYQ2s0Z092SUlUUUdoZjF1VXdKMFc4bm9Bc1hORGRqNnIwQUVlVHJRN3RrbHhPRTRDWWgtZ2hYSWI5NGpOaE9yTHMtTktiS0VlTzFMZ3VfbnVXWG1WekpoWDA2UHRuQ2FxWHJzMTBOZS1URmxRS2RRSnBvSlBtTU5HR0l5RmNsUHRzSnp0cUpFMzlUU3Q1NTZPdGRMSXRhTk1MSGxlQTZZS29ybHFTMEQ2eTFyRjRsNU1kN0wtdlRCUFBydHZaTEl0Rk5hNGJibUFZUDZGTEl4X2hUNjJXRW5OTEVJZHhvVHVXUU1iVWtrSkpnX0Y2b0EySk1nLVNhNHY5eFNR?oc=5",
+   "ts": "2026-11-29T23:28:00+05:30"
   },
   {
    "c": "War",
-   "t": "OPEC+ Sets 2027 Quotas as Iran War Clouds Baselines",
-   "s": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43d25oaXZMV2xvTVY1b0Z0Q2M5dUpzSGxKdF9VeXBYN2o1eU5jb0E5bmNCVGhsOWlKVjBUVm1jeFFNams5Yng4VzR2OEVlOUNXT2VXNWp6c0RNSWV3UGJKa2Q0MUxEQ0RtUWtSQg?oc=5",
-   "ts": "2026-11-29T11:08:25+05:30"
+   "t": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
+   "s": "Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVNjRkc2OEdIQmxZLS1QYmlQZG1kNlFZSzFsTGVlUDBsRnowTUlRMU5ySVg0cTJjV3ZFdVJubnRPY0hWMTBPSi1vLXlqakthWXRXX2gzMGNhWmpnVndQUDF6YkdBV1ZlSHdaeU5MQktUWmw2cXZ6amdSNkpvWkxlOS1lZ0lTVG51NDdiUjF1YUc1Rkx0OFlqdGFiZmJjYkcwUnU0R1FwdWJzWjhQbWJIb0pWVnlQVFhfZXNEWlcyOXEzMnJVd1pCMA?oc=5",
+   "ts": "2026-11-29T23:13:39+05:30"
   },
   {
    "c": "War",
-   "t": "Petrol, Diesel Prices Today, November 29, 2026",
-   "s": "News Karnataka",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbm93V0ZBQ0dXQktXLWZIMmRXZy1ZbDZNUXVSWUdwZHBjeGN0UkNtcFFaMEZGS1l3SW5aSWNobHMyTzkydW9YdGdENjZIRE1nQ0lmMWZnUG1tRmRJNHZyUGlYdXpSNlZvRlp5MWY2dmM3V29mN3dmMFoxOXJIV1BJNzZPYnRpRFgtYzhDRjREbzNsNWc?oc=5",
-   "ts": "2026-11-29T10:22:58+05:30"
+   "t": "OPEC+ Set to Freeze Q1 2027 Oil Quotas as Iran War and Quota Fights Drag On",
+   "s": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcG02cnVnU3FhNDFSNHlGckZaZE5yOXpWcmhDdFBZWWdtU1Z6OWhiTFppenUxeUJ1RzJ2VloydmM1Szh0X0NXSVBiQlk2UWlXVlpEYmVrRFNkX2dtWDJGbEJfMzJNakhPU1kybFNwQnBJYkM1LU95SFNYSFBGZzZhN2hpZHpkXzJaLWRKQ1I1TUc?oc=5",
+   "ts": "2026-11-29T22:27:13+05:30"
   },
   {
    "c": "War",
-   "t": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
-   "s": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUk5MY3prNTJLVEZtTXdpOXl0dUlJZzNXWHNDVC12Y0p5WXpnQ1VIdXNhdDRmM0VHc2FuZzU1aTFIX1pMSGcyalF5UFhXSDhGblF6VUJ2dDNzMUxNS0ljMVVzallnbUx1LW1GRGF5SUFHMWtheHRlWE1rYkdIby1TejdGUnlzME9OQXRRZ0p5clhHRG9GQldsam9IWW9rWjFzb05oUThBdWg4ejl2aTNFanc5S0Z2eG9HeWZ5aC1Tc3pxTUFOY2dKcklMRUN0YXdEejFMcdIB2gFBVV95cUxOQVFiX2dtTVJWM0hhVW9mMnh2NGNUWGMwOTdhRkdhdi1xaVlZeDJsM1lxTXd1MHVPS2pKSjRuXzhMVWRNSVhrclVoTzFsbHFuOUUxek5pZGhkUU5zcXNmQ2pNMWlYdzhLeEh5MUFIY0syMHZOdzZuTGtUamVuZHM2UzZ2UkhLTVpRYTBfSFpIcWZxaDlLZG1fMkRNZExZUGhjUFJ3LXJYdlZRQ0pQTEg4X2NJOER6YjR6aF9Ua1daQ1ppVHMxQ3dhSmRrdTNfQUVMZy0xQTNxX3JhZw?oc=5",
-   "ts": "2026-11-29T10:19:21+05:30"
+   "t": "Why is OPEC+ keeping oil production unchanged despite the Iran war, and what does it mean for global crude prices?",
+   "s": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeFJwblVVOUlOcWkwdlBfZzlOTU1GVW1DN3l5RURvVmxOSTMzeVFmeE1kRzI3S2VMWXF0UkxfeDMtNnZOcGR2QVg1dnVkZkJzZUxRUm01eTRKUUJqLWRVQ1FnVWpGY0JWeDNWOG9VRnJJTXVFNklhWGJhWVBMSk9SNHVyMGFEVV9EUjRQbURrTjlRZEhaODhWc3dzV2drcGRwTWU4UFZ3T3ZDNy1rUm9DTWFUNkVZRlhid3NBSG13dl9LQmdpd3NqRHEzUXIxSUtrUTYyQnRGNVF5SUdEQzJadUVUU2RrODE0aTV6TDE2dHo3aDE3aTR1SzlvMNIBgAJBVV95cUxPeVFVV2t1SkdfNDJFU2FvWjBIcGg3QkRWTmFkTktkNVBPdWpGOWxqMEtEdHN4NkU2YldHWDdIQUxMZE9hY0xaMHNaS0VlV08yeUxJZThvb3k4X01nME5rRU1aTS1TMS1hQ2ZubUFreGdldlNxMndZdy1lWmpXSl9kRDM5SEx4TE9lRXNIX1VWT2l2S1VreFBOYjN1VFR6Q1lVWXhuMjh0MF9ySGh1LTVCV3F2TE42MEtmVEwxbm5TZ0pZS2pqWjRQWk93NFRuREJCUFRnaXFRVk5wNGRLWm1tSmJwWTF4c3Znem9hdy1hc2hObGZfRmhTMzIzOF9EX1BT?oc=5",
+   "ts": "2026-11-29T22:06:09+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "White House economic adviser defends Trump’s remaining tariff powers",
+   "s": "The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeENDV2ZYb0ZpMGo1VzloTWE4X0ZyZV9hUkRjcmVRTjZYSHg4eTAycXBiX1lqeGUtY0NWN2c3cUZGSnhGaHEwd2pvenpYQTE1aTl0T2dNQW9MS25OQ1RuU0VuckhtVmlsaGlGRTNnUEE5VDJmTzN2dU1WZTdzbEZPSVVXeVhaUGxrajdkb05XNE0zeWVaMmQ4cmxRZm83aGRsSVprOEg3eGJEU2VMT1E?oc=5",
+   "ts": "2026-11-29T23:50:54+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "Why New Delhi is no longer a spectator in great-power politics",
+   "s": "BLiTZ - Fears None But God",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkhnNmRMQVFlVHBtOUdFbEFoazNac0p0ZmtXTlE0dWNuT1B6SHo3eTdIREFrenNudHp5M0lhcngyRVh0SWtHZUR1NVhUaEZGU0VjN1NzcmZYLXRyU0hLVXBMLUJyNFpKZHQ2aktUbmlGRWFkLUJqZDNPSHJ0cGVQcmEzcGpMQTVTNFdIVlBVc3dhVmxBYzhsQThCWWZxUjg?oc=5",
+   "ts": "2026-11-29T23:34:55+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "As Trump, Xi and Putin met, India was more than a spectator",
+   "s": "India's News.Net",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1hHMHJnRm5JQTVrN0lWcmtDSlRtRUdLSDRGVjBUVERjU3FQWXo0d1Y2UExmaExReXBMamgzbV9yanllcEswVEd0d2JCY0ttM2wwT0c3aGtOM29FZUNCVDdHRFRCNkFUbVpOTHFTbTZFT1pUZ3NhMmE1R28xTHhxejhnYkxGRGZnVTdfV2h6TEhOaFh6V2lZbmZGc1NzNEVR?oc=5",
+   "ts": "2026-11-29T21:28:00+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "India Faces Less Pressure to Finalize U.S. Trade Deal Following Midterm Elections, Emkay Global Says",
+   "s": "INDIA New England News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVoyZlgzRDlJMjJoLWo3N2U3blRZU1YwdXFORHh6cW8xT3NmLW50SkJ3QUdhbmRUYUtjcmRKcWFuem5QZk5Yb0hrTnVkMk54ejRwRmt2NTktRFRPZVVxR2J2dTBCUW9tRlNHdGppTVk1UzV4NWZ2NktCeVg3UEdNQ0lGYlo2Y2xacml2LVNVOWpGMVNLNTJfc09RNzMweTVHTS1CbmpzLVA1YTE5S1ZoM3p5REdLdmpNUzJSbnNGcVk2WUxTMmc?oc=5",
+   "ts": "2026-11-29T14:31:43+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "India, Canada poised to seal historic free trade pact",
+   "s": "The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT09IQ0ItWGg4dWhmaWdtTUNYMUpTZ0p1c2VNOHMwdWhtMnd0UHp4S1NFRUx6QWJ4azRTQnFNMTRsekFHUmdCN0NGWWZlRmpZUHcxNWlJeW5Naml3LXhvNktYX1JzQzRhTkxKTWl3ZVNtcUtKZ1VESFdzMjUtSTNUWmthYUc2UVNVbWJzbFdGaUYtXzRjdmg1TEt6LXRrSmlFRHU2UjhJZw?oc=5",
+   "ts": "2026-11-29T14:18:51+05:30"
   },
   {
    "c": "Diplomacy",
    "t": "Why The $70 Billion India Canada Trade Target Is No Slam Dun",
    "s": "ИФЗ РАН",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40WDUxanFEeFMzWlBIa2E5TVlmRGFmZVFOS3lwN0VPODhMUnloMHBKdktoMU1Gck50ZzAxSlNXVGpoZE1FWmZsRWhDX3FodDlNYWpNM2pROE9wbkJRdnc1eG1jZkJBZXhfZDRHWF84NTRlQmY1Z3Q2ck9IVQ?oc=5",
-   "ts": "2026-11-29T11:07:30+05:30"
+   "ts": "2026-11-29T11:08:37+05:30"
   },
   {
-   "c": "Diplomacy",
-   "t": "India's Russian Oil Imports Fall To 1.65 Million Barrels Per Day In November",
-   "s": "Deccan Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEtTV0pUY2IzZm0yZkJRSnQ0eU1GaFUzeFF3bzZRUEZ6SGxKREZXSF9UWkE3aWVuS1RlbWRoNUUyME41dVhWZDJJWHVwME5yckx5aEhrYTFuZmY5Ny1Md0w5YkVRcEFzUmhRVjBxLU42YUJCU3NEd2V4VG10ZjRLc2EwYnhhT2FaMXZHd0JjWHpPYXlBeWtEU1NzdVgxOHA2eG1CUC1ySmdEbWhWV0h0UVozWTVoTkFTc0Jxck9NOUdvQdIBwgFBVV95cUxNWEtTV0pUY2IzZm0yZkJRSnQ0eU1GaFUzeFF3bzZRUEZ6SGxKREZXSF9UWkE3aWVuS1RlbWRoNUUyME41dVhWZDJJWHVwME5yckx5aEhrYTFuZmY5Ny1Md0w5YkVRcEFzUmhRVjBxLU42YUJCU3NEd2V4VG10ZjRLc2EwYnhhT2FaMXZHd0JjWHpPYXlBeWtEU1NzdVgxOHA2eG1CUC1ySmdEbWhWV0h0UVozWTVoTkFTc0Jxck9NOUdvQQ?oc=5",
-   "ts": "2026-11-29T10:21:43+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "“No Exceptions, Even for Allies”: Trump Renews Tariff Offensive, Facing a Dilemma Between Fiscal Gains and Diplomatic Costs",
-   "s": "https://economy.ac/",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TYy1rczhtakRVdkpRSks2VlhxUHUwQ2xlVlhGaTEzRGRTYlR1dmRwZk04SXd6cl9Dbk16MFMxbVp6dDJwTHZHSGZNQk5jZlEtcjV6THR0UQ?oc=5",
-   "ts": "2026-11-29T07:18:34+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "Trump accelerator strengthened Ontario’s push to diversify trade",
-   "s": "The Sunday Guardian",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUthNjNMUFVaQlFTMnkxbk8xVWhtSWNneVh5eGJZdkRwMXFZN3lWcWtzOHlBRzRSZFlKNVZDenBYcjlDRkg5LTFYNDZNNzBwOXpXakk0T28zQUJJemh6RHJtMjg1Smt2MjV6YXA3OTVxVVVyRjROS2dwZHdYc1NxWTdJaFRRMml2d3NDOWtRdU5RVWpSZXFLX0JzdWdHODc4akVadk5QTzVxU2JYeEc2bU530gGyAUFVX3lxTE1FS2E2M0xQVVpCUVMyeTFuTzFVaG1JY2d5WHl4Yll2RHAxcVk3eVZxa3M4eUFHNFJkWUo1VkN6cFhyOUNGSDktMVg0Nk03MHA5eldqSTRPbzNBQkl6aHpEcm0yODVKa3YyNXphcDc5NXFVVXJGNE5LZ3Bkd1hzU3FZN0loVFEyaXZ3c0M5a1F1TlFValJlcUtfQnN1Z0c4NzhqRVp2TlBPNXFTYlh4RzZtTnc?oc=5",
-   "ts": "2026-11-29T03:40:48+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "U.S. proposal would raise tariffs on most European wines and spirits to 15%, exempting Champagne and Irish whiskey",
-   "s": "Vinetur",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUjc3dVR5NE12OUpTNDFFSlRDQ3V1a1VuWHVRbFFxOHRiMWpkMVRIVDRhOUZMWXhYR1dRZEd0QmpZcEpXYVRualdGWmtMcHpJWGotWXdUR0cyTFpIdVhES0lCckVUcGhWVkpTUVlfM2dkMFFCNGxqbmZLYnVBbWk3RWJuVEVQWW9mY0thNFllMktpaWM5bmtzS29zLWtESlp5N2Z4aVBfR29pN2ZWbzNJbFpwYUJxV3FudXI0NGJMWF9oaERFcGd6YVhQWWtsLTBUSWh1MFVYODE1YjB6NVAyb3F3amhuWFpIdEhXV2FB0gHzAUFVX3lxTE9yVldUcDV1a3JydC1IR1VGcjNUaDV1Ml9QTlZQNnZycTNlRmJfaW0wQ2FoRXhKMHE0djlhVEplWmYxSWx6OHUwdU93WUxkbnhncUVMb0NIaE14Nl9FQ2xudHROTzF5eVpQZkg5YUtfNXRMWFZ1WWl5SXVvS3VPTzdaWHNScjU0V1BORld3bTgyaHVBc0FhS1VLcnFTM0lkdTJyekMtOGd4UTVKMDc5QkY2NzNHN0k1azJhZ0RjUlIwWDJCYmk0dURYWC1JQkRrVkxVYm5kQTEwWGhucE52OXpldmFxaHd6bU5ycmhLd213VVFYUQ?oc=5",
-   "ts": "2026-11-28T19:55:45+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "Modi's Diplomatic Reset: India-US, Canada & EU Ties | What's Changing? | India-US Tensions-Home Work",
-   "s": "News18",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHpiSklWX3lPeUdPYXUzU0VEc0Y2T3V1WXc2UVhUREtmZTBVZVR2UnBhYVFueEVXSlpGUUNiUUxkNC13MzFXdFdjZGYyOVQwZEcwOHdmTU5QSzJLVDF0cWYxUW1JMFpzQ2Z1QmJaZi1XR2lUSGJiczlhYzNGODRoTTluWXJ2MzdmakRzV3J3NmtLTlU1ME03bUlYeFBwLTJORFg0S1N2Y29WTnp0RUkyeUU2YXNlVFRCZFNkRnNUQk11c25rSjFQdVJYUmNfeXhj0gHWAUFVX3lxTFB2eldtT2RfeXpQRmlHeERuckRqRU5CODlsanRKLTFGaHlWZHl6aTZPcjc4dlFZZjNRQ0FWSW45X1ljeW9jZFM4ZHpITFFIMWpIVE1fU1IzU3BZaGVRVDIxYXk1NG5KcGZUOEpyZURMMzh5a0ZBZFZqWjR1UzZKeGZ2V211WlJfdFdoUkpSSUNPMHFXRmRDZFFQVVlpRm1TdHpJR1FWaW5ObU9jMWRqaTJfOU9OVk5DSVNwVDc2czlpZnRYY2tHX2FYZnV1S3o3ald1NHpIYmc?oc=5",
-   "ts": "2026-11-28T19:53:00+05:30"
+   "c": "Rupee & RBI",
+   "t": "Indian Markets: RBI Policy, FIIs, Oil Prices Key Drivers",
+   "s": "Rediff MoneyWiz",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmkzRzJFUzdjS1FPT09pMEFScHNxYTJWVUlSSzBabUJRTWRFYWZsVzhQREgyNzJQYjAtRnVuQXkySXF0ZDVRXzFTWDdMQl9IWFlDaC1pVnlqQzRybXpvdGUzM1B2aGFUTUZJUWtIZnl1d21CcTdlLWMwZW1ET05FV2k3d0ZqQ19RNnAxa3lrd21CMWduOEhtYXF5Znh4S3pPbGtGOVBMQXnSAa4BQVVfeXFMUFRhRXRMN284RWdCZ2J0M21DbHlwWk1CR0VsZTdTQm9DaTNlMWZ0TlBxaUtkbzNueUJxRHVZb1Q3MVljaV95b2I4ei1RRURyNk5rOG1aTXdzVTI0RUtkemRLNFYwNlJWMWFXQjJHV1A1VVVzM1hndEhvWnMyRm5VVlkxRFNVc0o2MTJKaTVqTnljbTI1SkpyZjdscHNLQVVtZG9OV3ZjTllYOWY5TXB3?oc=5",
+   "ts": "2026-11-29T14:33:58+05:30"
   },
   {
    "c": "Rupee & RBI",
@@ -139,6 +146,13 @@
    "s": "tennews.in",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYVlpZTljQU40eEZKWE9Mel8yb0ZBZmRGN3BEbWE2U3BwY2xLaGxwYXVkaUlmRDBWWEFILThYc1lSajlIeEdGTnY5U2RzUHlkVHE5eUVCU3IwWkpvbnlDcVY4RGI0cGVGRjdiU1ZBNGEyUUpXMmxlSXJlcEZXemF6X0k4UVBLR0VVcjRyMGhBamo?oc=5",
    "ts": "2026-11-29T12:55:53+05:30"
+  },
+  {
+   "c": "Rupee & RBI",
+   "t": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch",
+   "s": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzB0VHRPbThoR3IyMk0tUm5OMkJDRGkxb2hDd0xDTktmc05Xa1hlelRvbzAteW52Y0NVWGZGc2pwbzJ2cldVUjhtSXA5dXVST3RYeGhlcERBdG0zYXJpb2QwTl83U0F6YkdaVlJfMHBmV3diaTFaY2JsVzFrZXBLQ2hRM0dlT255amQ2c3lPTHg5YUlQMFByS202TlI1aThaTjF4dFVNLVJucUxxWlZsaWNnaE9JckpXcGxEMWpESW1JenZkTUJGU2ZmTTV2VTRHeGJVcHBnSF8wblFUOVhqdDJkS3U?oc=5",
+   "ts": "2026-11-29T10:55:08+05:30"
   },
   {
    "c": "Rupee & RBI",
@@ -160,20 +174,6 @@
    "s": "Invezz",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzZxYXRlTHpYTmFteGJjdmRJQUxLeUFBWUM5bGR6RkVkWThqSE8yb3FMdk1kTDdzZ0ZTTFc3ZDJaUEtZcW1Dc2d1RDFvUjViMFQzbHNtdHo3YXpoTlNDblhkQ2FzOUZLNGpRUjdJVlE1WGtZdkNWcmpVSEpCWGw0NXNBRm5UVVdOWGIweDZydTlJbGh4YzBrNC1aVmlacmdBYlFIbzVLelM5U3VjamtNZmpQMXpGbzJBcXc?oc=5",
    "ts": "2026-11-28T17:30:35+05:30"
-  },
-  {
-   "c": "Rupee & RBI",
-   "t": "FII inflows in Indian markets reach Rs 1,29,579 crore in November",
-   "s": "Telangana Today",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV09ZZlpYajlYeHZ0R0x6TUR3cXIyYXpZUW9BSkpjQkRTbGNyWUNkR3NTTnRlckRvQ3lTc042YkE3cmg3VC1uVDg0c19WaFliMUpJMUktZVN6ZVNjVTZBTFBxbUZQMVhSTXJGTUotRG9nTjBLT3dRM1VqLWRTZ2I2bjZLemhoRXVNaDFaWU5ydWdtZTMx?oc=5",
-   "ts": "2026-11-28T11:13:33+05:30"
-  },
-  {
-   "c": "Rupee & RBI",
-   "t": "FII Inflows Surge To ₹1.29 Lakh Crore In November, Why Are Indian Stock Markets Losing Momentum?",
-   "s": "Free Press Journal",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzFrLTZ4eGItYjdMMDlNTzNUVWNPNlQ3YWRsaE5qc2tDOHlpaF9vX0Q5eWxPc1d6Nm1vNE82eFlFVmlPUktxNlhOVU00NWdQTGNoREpvbHlUV2FOREpEVkJDazRXVWlRUHM4aF8yeVgtTWdLbURHamlsNkVuTzRfVzB1NG1UcEltcmZTSjVEVEVaNkpIdnpUaXVhRTZmYlFyN3h6ai1jN1NuS1N4QkRzb0VRTlZLTEc0cEVEVWZRS0E5T0hsZk4waktZamFBamNBRF9j0gHTAUFVX3lxTE5XMWstNnh4Yi1iN0wwOU1PM1RVY082VDdhZGxoTmpza0M4eWloX29fRDl5bE9zV3o2bW80TzZ4WUVWaU9SS3E2WE5VTTQ1Z1BMY2hESm9seVRXYU5ESkRWQkNrNFdVaVFQczhoXzJ5WC1NZ0ttREdqaWw2RW5PNF9XMHU0bVRwSW1yZlNKNURURVo2Skh2elRpdWFFNmZiUXI3eHpqLWM3U25LU3hCRHNvRVFOVktMRzRwRURVZlFLQTlPSGxmTjBqS1lqYUFqY0FEX2M?oc=5",
-   "ts": "2026-11-28T10:56:12+05:30"
   }
  ]
 }
