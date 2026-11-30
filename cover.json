@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-30T02:52+05:30",
+ "updated": "2026-11-30T15:28+05:30",
  "issue": [
-  "Issue 20",
-  "Market close · Fri 27 Nov 2026"
+  "Issue 23",
+  "Market close · Mon 30 Nov 2026"
  ],
  "h1": [
-  "Sellers in",
-  "control."
+  "A good day for",
+  "Dalal Street."
  ],
- "deck": "Nifty closed at 25,607 (▼ 1.07%) and Sensex at 83,339 (▼ 1.17%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $91 a barrel and the rupee at 92.98 to the dollar.",
+ "deck": "Nifty closed at 25,972 (▲ 1.42%) and Sensex at 84,690 (▲ 1.62%). Over the last five sessions Nifty is up 0.7%. Brent crude is near $92 a barrel and the rupee at 92.33 to the dollar.",
  "stats": [
   {
-   "v": "83,339",
-   "l": "Sensex ▼ 1.17%, Fri 27 Nov"
+   "v": "84,690",
+   "l": "Sensex ▲ 1.62%, Mon 30 Nov"
   },
   {
-   "v": "25,607",
-   "l": "Nifty 50 ▼ 1.07%"
+   "v": "25,972",
+   "l": "Nifty 50 ▲ 1.42%"
   },
   {
-   "v": "+0.4%",
+   "v": "+0.7%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 23 rose and 57 fell. TECHM led the gainers (+100.00%), while SHRIRAMFIN fell the most (-3.99%). Bank Nifty ended ▼ 0.78%.",
-  "Across markets: Brent crude near $91 a barrel (-1.2% on the week), the rupee at 92.98 per dollar (weaker on the week), gold near $3,668 an ounce.",
-  "In the headlines: “Oil, inflation and tariffs test Dalal Street’s nerve” (The Hans India). “OPEC+ fails to make progress on key 2027 decisions as rifts emerge” (Reuters).",
+  "Of the 80 large stocks this page tracks, 59 rose and 20 fell. HAL led the gainers (+3.92%), while POLICYBZR fell the most (-3.28%). Bank Nifty ended ▲ 1.67%.",
+  "Across markets: Brent crude near $92 a barrel (-0.6% on the week), the rupee at 92.33 per dollar (stronger on the week), gold near $3,684 an ounce.",
+  "In the headlines: “Stock Market Today: Sensex Jumps Over 1,000 Points, Nifty Crosses 25,850 as Indian Markets Rally” (theopenpress.in). “Inside OPEC: Quota Battle To Shape 2027 Oil Prices” (WE News English).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
    "h": "Oil ▼1%",
-   "p": "Brent moved -1.2% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
+   "p": "Brent moved -0.6% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
   },
   {
-   "h": "Rupee 92.98",
-   "p": "The rupee is at 92.98 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.33",
+   "p": "The rupee is at 92.33 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge (Reuters)",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5"
+   "p": "Inside OPEC: Quota Battle To Shape 2027 Oil Prices (WE News English)",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1FRcldoZmZ1YmcyTnNlLXBDWVJDNVA2RTV0bm9aLU1LRldaZ3U2WF9qSDludUxCa0xocVdYVVN5dUFUWTIzUEZrbnloMEhvLWlxZi1hRWRnOU5GbVdZckhDUzlqZnZKS2VCRFpYV2o3V3ZaUE1xQTJ6a3BnZ0xveHlB?oc=5"
   }
  ]
 }
