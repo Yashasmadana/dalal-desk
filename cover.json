@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-01T09:29+05:30",
+ "updated": "2026-12-02T17:23+05:30",
  "issue": [
-  "Issue 24",
-  "Market close · Tue 1 Dec 2026"
+  "Issue 25",
+  "Market close · Wed 2 Dec 2026"
  ],
  "h1": [
   "Sellers in",
   "control."
  ],
- "deck": "Nifty closed at 26,013 (▼ 0.53%) and Sensex at 84,897 (▲ 1.87%). Over the last five sessions Nifty is up 2.6%. Brent crude is near $89 a barrel and the rupee at 91.56 to the dollar.",
+ "deck": "Nifty closed at 25,670 (▼ 0.86%) and Sensex at 83,631 (▼ 1.01%). Over the last five sessions Nifty is down 0.6%. Brent crude is near $96 a barrel and the rupee at 92.98 to the dollar.",
  "stats": [
   {
-   "v": "84,897",
-   "l": "Sensex ▲ 1.87%, Tue 1 Dec"
+   "v": "83,631",
+   "l": "Sensex ▼ 1.01%, Wed 2 Dec"
   },
   {
-   "v": "26,013",
-   "l": "Nifty 50 ▼ 0.53%"
+   "v": "25,670",
+   "l": "Nifty 50 ▼ 0.86%"
   },
   {
-   "v": "+2.6%",
+   "v": "-0.6%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 37 rose and 43 fell. TMPV led the gainers (+3.57%), while TECHM fell the most (-2.77%). Bank Nifty ended ▼ 0.61%.",
-  "Across markets: Brent crude near $89 a barrel (-0.0% on the week), the rupee at 91.56 per dollar (stronger on the week), gold near $3,658 an ounce.",
-  "In the headlines: “Sensex, Nifty drop by over 100 points as markets open in red | Business News” (Hindustan Times). “Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption” (EnergyNow.com).",
+  "Of the 80 large stocks this page tracks, 15 rose and 64 fell. TRENT led the gainers (+3.76%), while TCS fell the most (-3.92%). Bank Nifty ended ▼ 0.60%.",
+  "Across markets: Brent crude near $96 a barrel (+5.1% on the week), the rupee at 92.98 per dollar (little changed on the week), gold near $3,659 an ounce.",
+  "In the headlines: “Sensex sheds 852 points, Nifty dips 223 points amid rising oil prices, RBI rate hike fears” (Mid-Day). “Nigeria's Dangote eyes world's biggest refinery after historic IPO” (eNCA).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼0%",
-   "p": "Brent moved -0.0% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
+   "h": "Oil ▲5%",
+   "p": "Brent is up 5.1% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
-   "h": "Rupee 91.56",
-   "p": "The rupee is at 91.56 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.98",
+   "p": "The rupee is at 92.98 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption (EnergyNow.com)",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
+   "p": "Nigeria's Dangote eyes world's biggest refinery after historic IPO (eNCA)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzJmUDN5WG9ZVTVQNHlNS0E2YUFpcllfbVJjbXFKb09zbVRlZWVQa1hIZ1hXMDNFaEhxemtVY19mZHE1TVlpMmx4bmZ3bl9OMzkyVXItV2gzdnBQVG9hVmRqSE8yNkRCTzlGZ2xnekNNZ3MtbXB3MzRVTnRYZ0U5eWQ0dzAwTHR2YjFFZHAwM0Fka1cyVzJGelRB?oc=5"
   }
  ]
 }
