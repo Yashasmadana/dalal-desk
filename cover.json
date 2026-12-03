@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-02T17:23+05:30",
+ "updated": "2026-12-03T21:27+05:30",
  "issue": [
-  "Issue 25",
-  "Market close · Wed 2 Dec 2026"
+  "Issue 26",
+  "Market close · Thu 3 Dec 2026"
  ],
  "h1": [
-  "Sellers in",
-  "control."
+  "Three down days in a",
+  "row."
  ],
- "deck": "Nifty closed at 25,670 (▼ 0.86%) and Sensex at 83,631 (▼ 1.01%). Over the last five sessions Nifty is down 0.6%. Brent crude is near $96 a barrel and the rupee at 92.98 to the dollar.",
+ "deck": "Nifty closed at 25,648 (▼ 0.08%) and Sensex at 83,367 (▼ 0.31%). Over the last five sessions Nifty is down 0.9%. Brent crude is near $91 a barrel and the rupee at 92.87 to the dollar.",
  "stats": [
   {
-   "v": "83,631",
-   "l": "Sensex ▼ 1.01%, Wed 2 Dec"
+   "v": "83,367",
+   "l": "Sensex ▼ 0.31%, Thu 3 Dec"
   },
   {
-   "v": "25,670",
-   "l": "Nifty 50 ▼ 0.86%"
+   "v": "25,648",
+   "l": "Nifty 50 ▼ 0.08%"
   },
   {
-   "v": "-0.6%",
+   "v": "-0.9%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 15 rose and 64 fell. TRENT led the gainers (+3.76%), while TCS fell the most (-3.92%). Bank Nifty ended ▼ 0.60%.",
-  "Across markets: Brent crude near $96 a barrel (+5.1% on the week), the rupee at 92.98 per dollar (little changed on the week), gold near $3,659 an ounce.",
-  "In the headlines: “Sensex sheds 852 points, Nifty dips 223 points amid rising oil prices, RBI rate hike fears” (Mid-Day). “Nigeria's Dangote eyes world's biggest refinery after historic IPO” (eNCA).",
+  "Of the 80 large stocks this page tracks, 38 rose and 42 fell. APOLLOHOSP led the gainers (+3.03%), while PNB fell the most (-2.76%). Bank Nifty ended ▼ 0.80%.",
+  "Across markets: Brent crude near $91 a barrel (-4.2% on the week), the rupee at 92.87 per dollar (weaker on the week), gold near $3,789 an ounce.",
+  "In the headlines: “Sensex Today: Sensex, Nifty Expected to Open Higher; GIFT N…” (theopenpress.in). “Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower” (The National).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▲5%",
-   "p": "Brent is up 5.1% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
+   "h": "Oil ▼4%",
+   "p": "Brent is down 4.2% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.98",
-   "p": "The rupee is at 92.98 per dollar, little changed on the week."
+   "h": "Rupee 92.87",
+   "p": "The rupee is at 92.87 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "Nigeria's Dangote eyes world's biggest refinery after historic IPO (eNCA)",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzJmUDN5WG9ZVTVQNHlNS0E2YUFpcllfbVJjbXFKb09zbVRlZWVQa1hIZ1hXMDNFaEhxemtVY19mZHE1TVlpMmx4bmZ3bl9OMzkyVXItV2gzdnBQVG9hVmRqSE8yNkRCTzlGZ2xnekNNZ3MtbXB3MzRVTnRYZ0U5eWQ0dzAwTHR2YjFFZHAwM0Fka1cyVzJGelRB?oc=5"
+   "p": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower (The National)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5"
   }
  ]
 }
