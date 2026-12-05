@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:04+05:30",
+ "updated": "2026-12-05T14:44+05:30",
  "issue": [
   "Issue 27",
   "Market close · Fri 4 Dec 2026"
@@ -8,7 +8,7 @@
   "The slide",
   "pauses."
  ],
- "deck": "Nifty closed at 25,699 (▲ 0.20%) and Sensex at 83,797 (▲ 0.52%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $91 a barrel and the rupee at 92.97 to the dollar.",
+ "deck": "Nifty closed at 25,699 (▲ 0.20%) and Sensex at 83,797 (▲ 0.52%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $92 a barrel and the rupee at 92.98 to the dollar.",
  "stats": [
   {
    "v": "83,797",
@@ -25,23 +25,23 @@
  ],
  "story": [
   "Of the 80 large stocks this page tracks, 35 rose and 45 fell. BANKBARODA led the gainers (+4.39%), while ULTRACEMCO fell the most (-2.90%). Bank Nifty ended ▲ 1.33%.",
-  "Across markets: Brent crude near $91 a barrel (-5.1% on the week), the rupee at 92.97 per dollar (weaker on the week), gold near $3,660 an ounce.",
-  "In the headlines: “Stock Market Today, December 4: Sensex, Nifty, GIFT Nifty, RBI Policy and Stocks in Focus” (theopenpress.in). “Iran Claims 3 Oil Tankers Hit Naval Mines in Strait of Hormuz, 2 Vessels Turn Back – What Happened Near Oman’s Coast?” (The Sunday Guardian).",
+  "Across markets: Brent crude near $92 a barrel (-4.0% on the week), the rupee at 92.98 per dollar (little changed on the week), gold near $3,783 an ounce.",
+  "In the headlines: “Sensex, Nifty Flip as RBI Policy Looms” (jeevanutsahnews.in). “US F-16 pilot in good condition after fighter downed near Iran, US military says” (The Express Tribune).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼5%",
-   "p": "Brent is down 5.1% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼4%",
+   "p": "Brent is down 4.0% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.97",
-   "p": "The rupee is at 92.97 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.98",
+   "p": "The rupee is at 92.98 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "Iran Claims 3 Oil Tankers Hit Naval Mines in Strait of Hormuz, 2 Vessels Turn Back – What Happened Near Oman’s Coast? (The Sunday Guardian)",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZjdZNDdHbDRPVktqZzNvU2RVQ2QtVHg1MkNqNnJsLUU2RGxhdF82RHBpZ0JWay1Sa1dXNVA4c2xOQ3IzVUJHX1lxTDM2NERhOGp3aF9iTDlOdGlyMUN2ZW5xd0xvVUdLX0FhYkJwZjdiMmZOcWdkMWJoU1ZNQ19ScXNsd3hlTlQzLTR1STdkMEVOVTF0YUt5TVRPT2tDdjN5R0ZfZEViOVcwd1htOHBtVU1aN1dwZWZMQVhPa3J6YWRibGdTSGRvYTZaRVJmZEtxWXU1RlVJak56UjVRSHluZGI0YlFMWE5pWE9DekVqOGltdmdVcEhBY0hSTGNQR0hEbWpwZjgzWTlHTThtc2dLXzZkTUtGSUR0dTNHOC0ybmpXd9IBpwJBVV95cUxNUFU1SGIxT2t2WVotd2F3ajNlT1V3M0dCaC1Xa3lqSlFDSXlDck1Pc2JQeDZZN1p0aExydnhiZG0wUVZGTnl6aHJFLUU1OTEtbWR2QUI0eEYtOG1oZGFnYjVwQ1FaNWZUek5QZndfQUhQSThuOTFZS1NqZ1FQRzdrcVpqbGZtekJGN2RyLWJuUVhDUWxPdHp4SU00dEJ4Z2U2LTNEUXpKeFhuSjNENmdfMjVYUVVHQ0ZsNkJVT3V5cURSX3ZPckQyeE93R0IxNXhuTWNCTHZGTmpPQ251cFlNT1BVa2JwQTVDRS1nWTgweS1Dck5taVltRVlFcXVNT1BPN3ZrV0VHOUlkUm5yTXV5Rml0cDhTcFlSZmpKclFoU0tDbEktT2ZV?oc=5"
+   "p": "US F-16 pilot in good condition after fighter downed near Iran, US military says (The Express Tribune)",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDVwNW9HYjVVZGZlZWoyRURQMzMxbWdGMUpPSGEwOEtZTzNLdzN3UUdJbmQ5UnFkRVlzMW1XaVJCVHFwUkU3T3NJektadTBUZVk1U0t1b3dJNVZPMFhKOUpKSnZhZ0RqWXZHQ0w2aC1HSy1VMGgxOHNodDB5RzhTSkNoZnhaSThWbXYwZmxiREN0T2xpNnF6SDh5QW9NMGY1YmRMMXZpMGtFWUtwVzFBUWFB0gG6AUFVX3lxTE9abUxOUE9MSGhhWjd1NWIxNWE2dVZod2RoUTBoN210M0tFV1hwT214OHBENGNKUklLcERTc3VvMERtX0tNR2g5bUtIRTlDaFp6NzkzVTFPT2tsNEhGaTZNcGFqWTRhRlZfUkhkQ19lQXJTQ05MZE9aTVVHS2tob2I4S0dTc2hGTnFTeHQ4dUdTV0QxRTl6R0xVdHpNMHJOaFRRdWFwblFTS1MwTnpmSWItZFJYX0JicHFaZw?oc=5"
   }
  ]
 }
