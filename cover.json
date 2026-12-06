@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:28+05:30",
+ "updated": "2026-12-07T02:52+05:30",
  "issue": [
   "Issue 27",
   "Market close · Fri 4 Dec 2026"
@@ -8,7 +8,7 @@
   "The slide",
   "pauses."
  ],
- "deck": "Nifty closed at 25,699 (▲ 0.20%) and Sensex at 83,797 (▲ 0.52%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $92 a barrel and the rupee at 92.98 to the dollar.",
+ "deck": "Nifty closed at 25,699 (▲ 0.20%) and Sensex at 83,797 (▲ 0.52%). Over the last five sessions Nifty is up 0.4%. Brent crude is near $92 a barrel and the rupee at 92.96 to the dollar.",
  "stats": [
   {
    "v": "83,797",
@@ -25,8 +25,8 @@
  ],
  "story": [
   "Of the 80 large stocks this page tracks, 35 rose and 45 fell. BANKBARODA led the gainers (+4.39%), while ULTRACEMCO fell the most (-2.90%). Bank Nifty ended ▲ 1.33%.",
-  "Across markets: Brent crude near $92 a barrel (-4.0% on the week), the rupee at 92.98 per dollar (little changed on the week), gold near $3,783 an ounce.",
-  "In the headlines: “Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus” (theopenpress.in). “US military probes friendly fire in jet downed near Iran, media reports say” (The Express Tribune).",
+  "Across markets: Brent crude near $92 a barrel (-4.0% on the week), the rupee at 92.96 per dollar (little changed on the week), gold near $3,783 an ounce.",
+  "In the headlines: “Stock Price, Market Indices, Price, Stock Performance & Comparison” (Moneycontrol.com). “Iran says two tankers on fire after hitting mines in Hormuz” (Daily Sun).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
@@ -35,13 +35,13 @@
    "p": "Brent is down 4.0% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.98",
-   "p": "The rupee is at 92.98 per dollar, little changed on the week."
+   "h": "Rupee 92.96",
+   "p": "The rupee is at 92.96 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "US military probes friendly fire in jet downed near Iran, media reports say (The Express Tribune)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2ZqNzRJaGpKNExzZEpVSnZWRkRYTE9yYkdvT1ozZmxQeVN5c0hpTnQ3Ujd5MF9OdEszM3B5Z01oaUVTdUlETkVrR2NlYU14dHI4bnJTRm0tS0pvWDNvUkhzMTRyQzhKMU13dlpiM216Z0U4c0V0QzBJQ2xvVF95eG80aWFLNGlLcFdXN1FUVkZEY1pLVF9BeWtSdEU5RF9BVzJkZVJ5bWt3T2xYcEZMVA?oc=5"
+   "p": "Iran says two tankers on fire after hitting mines in Hormuz (Daily Sun)",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajZwLWNuSzJScmVqYWduMjlWZ05JYjJSMlVmNDNWeGFBb2pOdXN1QmFGcHNCZEZhOFZ5YjM0ZjlZaVU0N2V1ai1pdVc2SWtZamNrdmNGZzhqM09zbjl0eUtGWUZmSzFCUU9JUl9IRXo1UERTTEZQZXBGOVlabE9RQ3ZiMC1MN091QTRwbC1VVDVvQTd5ZHNLSkJxVzVDM28?oc=5"
   }
  ]
 }
