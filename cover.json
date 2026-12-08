@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:27+05:30",
+ "updated": "2026-12-08T08:32+05:30",
  "issue": [
   "Issue 30",
   "Market close · Mon 7 Dec 2026"
@@ -8,40 +8,40 @@
   "A good day for",
   "Dalal Street."
  ],
- "deck": "Nifty closed at 25,846 (▲ 0.57%) and Sensex at 84,231 (▲ 0.52%). Over the last five sessions Nifty is down 1.2%. Brent crude is near $93 a barrel and the rupee at 92.72 to the dollar.",
+ "deck": "Nifty closed at 25,921 (▲ 0.87%) and Sensex at 84,200 (▼ 0.33%). Over the last five sessions Nifty is down 0.9%. Brent crude is near $89 a barrel and the rupee at 92.71 to the dollar.",
  "stats": [
   {
-   "v": "84,231",
-   "l": "Sensex ▲ 0.52%, Mon 7 Dec"
+   "v": "84,200",
+   "l": "Sensex ▼ 0.33%, Mon 7 Dec"
   },
   {
-   "v": "25,846",
-   "l": "Nifty 50 ▲ 0.57%"
+   "v": "25,921",
+   "l": "Nifty 50 ▲ 0.87%"
   },
   {
-   "v": "-1.2%",
+   "v": "-0.9%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 51 rose and 27 fell. TECHM led the gainers (+5.37%), while IDFCFIRSTB fell the most (-3.70%). Bank Nifty ended ▼ 0.05%.",
-  "Across markets: Brent crude near $93 a barrel (-3.1% on the week), the rupee at 92.72 per dollar (little changed on the week), gold near $3,806 an ounce.",
-  "In the headlines: “Sensex Today: Market Outlook, Nifty Levels and 6 Stocks to Watch on December 7” (theopenpress.in). “How two Indian brothers built an oil empire in Nigeria after $1.5 billion fraud case” (The Times of India).",
+  "Of the 80 large stocks this page tracks, 61 rose and 19 fell. TECHM led the gainers (+5.38%), while IDFCFIRSTB fell the most (-2.91%). Bank Nifty ended ▲ 0.23%.",
+  "Across markets: Brent crude near $89 a barrel (-5.7% on the week), the rupee at 92.71 per dollar (weaker on the week), gold near $3,804 an ounce.",
+  "In the headlines: “GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty; crude oil falls, Asian markets weak” (Moneycontrol.com). “INDIA BONDS-India bonds may open firmer as US yields, crude ease” (marketscreener.com).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼3%",
-   "p": "Brent is down 3.1% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼6%",
+   "p": "Brent is down 5.7% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.72",
-   "p": "The rupee is at 92.72 per dollar, little changed on the week."
+   "h": "Rupee 92.71",
+   "p": "The rupee is at 92.71 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "How two Indian brothers built an oil empire in Nigeria after $1.5 billion fraud case (The Times of India)",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeEJMdW4xbWpLVVZURnA5a3I5OTgzSk1uU1ZYbG16Q0RmLUtMU0xDQXdhcEd3bmdvMFc1TEczU2NKbDV5X0Z0dHZqWW5pWjgwRHVzdWRFQnZQdjdIQTlmYkNsOTR1Vi1xYzdfSXhpS1ZHcmZNeW1RV25MQXFwcDdXbkpjYzJjZWI4dmIzaXJ1T3ZVdEhzWnM3aWtnT0gwa2IzRWc5QUl2eVEzRXhmOFJ6M0JDMXJlV1pEWmRhcXo4RTl2NXdZX21Eb2xaU1A2Z2x4LUNWQjdZMXZ4Z2dPTTR4NFdOTWd0ZTBocFBfZXR2UVBEY1h1dmNYYnlTSmpvaWJmejFYdS1CUlLSAY4CQVVfeXFMTjFLZGlxU0tEVW1XVmI3SzVpeU9EZUZlWTZqdHJaaUt0MllwSTNJMFMzeWNWVU56bnU4SUdSWV9GTUNFSmxXdVRTZklUYm04TmxDWERvQ0Q0b2JYUlZRbENleFE4eG1ON2prTXZ3YV9YZEFEeHZHYThqdVMyemNVODNBNjZmWExyRUVxR3lQTWpNdTRSVzYyTmlLTGV6MGoxVHQ2a2d4VldpMFNtVUtEdmlwajk2eHV5SkIwRWFZLXR1TFY4Ujh1LTZlVHdyaEg0RWJCM1VqNWJoeUNUbHhOMHYwZU5DQjc4dVFPSFBFWGVoX1cxRWFyWTVlSGZwY1BfaVVEOUxvVmlVeFVfTlpB?oc=5"
+   "p": "INDIA BONDS-India bonds may open firmer as US yields, crude ease (marketscreener.com)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQllRRXNFYjZ0TEkxYkZKS2MzUWJPbXR3THJ6Nk0yTnZ2WFlpZUdsZDhaaDM4cGNxWjlpeGdHcmhUWTlQNTBCWTJZOHFZbTR6dEN1TXFnMWZ0Y0JWV3hWUGFQa1E2eEpYbzJTS0FIRW5adjR2aDVhLWV5bHJSTnpWSGtVai1NWW1rUTJWSW91MzliTkIwQXRkYjVodXZ0UjlsdmN6WmVnQ0Z0WnBlUUR6WEFhUHRCV0k?oc=5"
   }
  ]
 }
