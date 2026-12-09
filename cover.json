@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-09T05:40+05:30",
+ "updated": "2026-12-09T18:26+05:30",
  "issue": [
-  "Issue 31",
-  "Market close · Tue 8 Dec 2026"
+  "Issue 32",
+  "Market close · Wed 9 Dec 2026"
  ],
  "h1": [
-  "A good day for",
-  "Dalal Street."
+  "Four up days in a",
+  "row."
  ],
- "deck": "Nifty closed at 25,935 (▲ 0.92%) and Sensex at 84,539 (▲ 0.89%). Over the last five sessions Nifty is down 0.9%. Brent crude is near $91 a barrel and the rupee at 92.53 to the dollar.",
+ "deck": "Nifty closed at 25,963 (▲ 0.11%) and Sensex at 84,512 (▲ 0.13%). Over the last five sessions Nifty is up 1.1%. Brent crude is near $88 a barrel and the rupee at 92.43 to the dollar.",
  "stats": [
   {
-   "v": "84,539",
-   "l": "Sensex ▲ 0.89%, Tue 8 Dec"
+   "v": "84,512",
+   "l": "Sensex ▲ 0.13%, Wed 9 Dec"
   },
   {
-   "v": "25,935",
-   "l": "Nifty 50 ▲ 0.92%"
+   "v": "25,963",
+   "l": "Nifty 50 ▲ 0.11%"
   },
   {
-   "v": "-0.9%",
+   "v": "+1.1%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 51 rose and 29 fell. TCS led the gainers (+4.76%), while GODREJCP fell the most (-2.84%). Bank Nifty ended ▲ 0.06%.",
-  "Across markets: Brent crude near $91 a barrel (-4.4% on the week), the rupee at 92.53 per dollar (weaker on the week), gold near $3,776 an ounce.",
-  "In the headlines: “BSE SENSEX Falls to 84,406.94 as Bank Stocks Offset Defence Rally” (BBN Times). “Middle East latest: UAE condemns Houthi attack on Saudi gas facility” (The National).",
+  "Of the 80 large stocks this page tracks, 33 rose and 46 fell. ETERNAL led the gainers (+6.05%), while HEROMOTOCO fell the most (-2.51%). Bank Nifty ended ▲ 0.22%.",
+  "Across markets: Brent crude near $88 a barrel (-7.2% on the week), the rupee at 92.43 per dollar (little changed on the week), gold near $3,801 an ounce.",
+  "In the headlines: “Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision” (The Hindu). “India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover” (Yahoo Finance).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼4%",
-   "p": "Brent is down 4.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼7%",
+   "p": "Brent is down 7.2% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.53",
-   "p": "The rupee is at 92.53 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.43",
+   "p": "The rupee is at 92.43 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "Middle East latest: UAE condemns Houthi attack on Saudi gas facility (The National)",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5"
+   "p": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover (Yahoo Finance)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUVuVldEUWdJcXN3SGpJS3ZELXBzQTh2UTlHU3VvRUg3RWdzUlJ0b251VS1HaVMwc19KQjUyYjVfalFGZlZ3RmlVTzV5UHdhLVAwTWNDS1ZSd2RCSE1xNTVSV2VtUDZ6dUFJdGZ2bC04Rlp4eXJpMkpUY01jUHdvYk1DN1lGUkl2WnhYWG1rQ0NtQQ?oc=5"
   }
  ]
 }
