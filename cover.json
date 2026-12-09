@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-08T08:32+05:30",
+ "updated": "2026-12-09T05:40+05:30",
  "issue": [
-  "Issue 30",
-  "Market close · Mon 7 Dec 2026"
+  "Issue 31",
+  "Market close · Tue 8 Dec 2026"
  ],
  "h1": [
   "A good day for",
   "Dalal Street."
  ],
- "deck": "Nifty closed at 25,921 (▲ 0.87%) and Sensex at 84,200 (▼ 0.33%). Over the last five sessions Nifty is down 0.9%. Brent crude is near $89 a barrel and the rupee at 92.71 to the dollar.",
+ "deck": "Nifty closed at 25,935 (▲ 0.92%) and Sensex at 84,539 (▲ 0.89%). Over the last five sessions Nifty is down 0.9%. Brent crude is near $91 a barrel and the rupee at 92.53 to the dollar.",
  "stats": [
   {
-   "v": "84,200",
-   "l": "Sensex ▼ 0.33%, Mon 7 Dec"
+   "v": "84,539",
+   "l": "Sensex ▲ 0.89%, Tue 8 Dec"
   },
   {
-   "v": "25,921",
-   "l": "Nifty 50 ▲ 0.87%"
+   "v": "25,935",
+   "l": "Nifty 50 ▲ 0.92%"
   },
   {
    "v": "-0.9%",
@@ -24,24 +24,24 @@
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 61 rose and 19 fell. TECHM led the gainers (+5.38%), while IDFCFIRSTB fell the most (-2.91%). Bank Nifty ended ▲ 0.23%.",
-  "Across markets: Brent crude near $89 a barrel (-5.7% on the week), the rupee at 92.71 per dollar (weaker on the week), gold near $3,804 an ounce.",
-  "In the headlines: “GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty; crude oil falls, Asian markets weak” (Moneycontrol.com). “INDIA BONDS-India bonds may open firmer as US yields, crude ease” (marketscreener.com).",
+  "Of the 80 large stocks this page tracks, 51 rose and 29 fell. TCS led the gainers (+4.76%), while GODREJCP fell the most (-2.84%). Bank Nifty ended ▲ 0.06%.",
+  "Across markets: Brent crude near $91 a barrel (-4.4% on the week), the rupee at 92.53 per dollar (weaker on the week), gold near $3,776 an ounce.",
+  "In the headlines: “BSE SENSEX Falls to 84,406.94 as Bank Stocks Offset Defence Rally” (BBN Times). “Middle East latest: UAE condemns Houthi attack on Saudi gas facility” (The National).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼6%",
-   "p": "Brent is down 5.7% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼4%",
+   "p": "Brent is down 4.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.71",
-   "p": "The rupee is at 92.71 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.53",
+   "p": "The rupee is at 92.53 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "INDIA BONDS-India bonds may open firmer as US yields, crude ease (marketscreener.com)",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQllRRXNFYjZ0TEkxYkZKS2MzUWJPbXR3THJ6Nk0yTnZ2WFlpZUdsZDhaaDM4cGNxWjlpeGdHcmhUWTlQNTBCWTJZOHFZbTR6dEN1TXFnMWZ0Y0JWV3hWUGFQa1E2eEpYbzJTS0FIRW5adjR2aDVhLWV5bHJSTnpWSGtVai1NWW1rUTJWSW91MzliTkIwQXRkYjVodXZ0UjlsdmN6WmVnQ0Z0WnBlUUR6WEFhUHRCV0k?oc=5"
+   "p": "Middle East latest: UAE condemns Houthi attack on Saudi gas facility (The National)",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5"
   }
  ]
 }
