@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-09T18:26+05:30",
+ "updated": "2026-12-10T09:48+05:30",
  "issue": [
-  "Issue 32",
-  "Market close · Wed 9 Dec 2026"
+  "Issue 33",
+  "Market close · Thu 10 Dec 2026"
  ],
  "h1": [
-  "Four up days in a",
-  "row."
+  "Streak",
+  "snapped."
  ],
- "deck": "Nifty closed at 25,963 (▲ 0.11%) and Sensex at 84,512 (▲ 0.13%). Over the last five sessions Nifty is up 1.1%. Brent crude is near $88 a barrel and the rupee at 92.43 to the dollar.",
+ "deck": "Nifty closed at 25,896 (▼ 0.26%) and Sensex at 84,710 (▲ 0.23%). Over the last five sessions Nifty is up 1.0%. Brent crude is near $88 a barrel and the rupee at 92.56 to the dollar.",
  "stats": [
   {
-   "v": "84,512",
-   "l": "Sensex ▲ 0.13%, Wed 9 Dec"
+   "v": "84,710",
+   "l": "Sensex ▲ 0.23%, Thu 10 Dec"
   },
   {
-   "v": "25,963",
-   "l": "Nifty 50 ▲ 0.11%"
+   "v": "25,896",
+   "l": "Nifty 50 ▼ 0.26%"
   },
   {
-   "v": "+1.1%",
+   "v": "+1.0%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 33 rose and 46 fell. ETERNAL led the gainers (+6.05%), while HEROMOTOCO fell the most (-2.51%). Bank Nifty ended ▲ 0.22%.",
-  "Across markets: Brent crude near $88 a barrel (-7.2% on the week), the rupee at 92.43 per dollar (little changed on the week), gold near $3,801 an ounce.",
-  "In the headlines: “Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision” (The Hindu). “India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover” (Yahoo Finance).",
+  "Of the 80 large stocks this page tracks, 25 rose and 55 fell. HAL led the gainers (+4.34%), while POWERGRID fell the most (-2.08%). Bank Nifty ended ▼ 0.23%.",
+  "Across markets: Brent crude near $88 a barrel (-5.6% on the week), the rupee at 92.56 per dollar (stronger on the week), gold near $3,807 an ounce.",
+  "In the headlines: “Opening Bell: Sensex Gains 28 Points, Nifty 50 Slips 27 Points as IT Stocks Drag” (Dalal Street Investment Journal). “US urges shipowners to send more oil tankers through Strait of Hormuz despite Iran attacks: Report | Hindustan Times” (Hindustan Times).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼7%",
-   "p": "Brent is down 7.2% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼6%",
+   "p": "Brent is down 5.6% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.43",
-   "p": "The rupee is at 92.43 per dollar, little changed on the week."
+   "h": "Rupee 92.56",
+   "p": "The rupee is at 92.56 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover (Yahoo Finance)",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUVuVldEUWdJcXN3SGpJS3ZELXBzQTh2UTlHU3VvRUg3RWdzUlJ0b251VS1HaVMwc19KQjUyYjVfalFGZlZ3RmlVTzV5UHdhLVAwTWNDS1ZSd2RCSE1xNTVSV2VtUDZ6dUFJdGZ2bC04Rlp4eXJpMkpUY01jUHdvYk1DN1lGUkl2WnhYWG1rQ0NtQQ?oc=5"
+   "p": "US urges shipowners to send more oil tankers through Strait of Hormuz despite Iran attacks: Report | Hindustan Times (Hindustan Times)",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR05TT3IzcVQ0cm1hSWhjWGQtWWthekhoN25JSDBVVHpSV0FpQlRURDhDcFdsNndLYm1RRmxDR1VleFZyWlQzSWVXanpyVVplTnlNU0dmaGVHM0M2dW1Oel92NjRFMXZJUUVib3V6b3QxMXotVTFfOXhiOE93TTU5T3RQMndNTENUTi1CR3RpZVFvU01hLTEwSW1OTkhxYXlyQjRCMWwyYzloamEtdTV3YWp0Ui14Mkd6U29WS2h4LTZSRzNvOWxVS0ZORUw1T2M1ZmhaVGdUU0R2X21RbjZENnN1b1huYXliNXY0dmp1cFQ3ODZoak9KMDRIYmrSAYICQVVfeXFMUEQtNExjdm5rQ3M0ZXJZc09mZHJ4Q1ZYRnpWNENIc0taa1gzN2owX3ZxbThhVFB5dDVyU1pSZnRrYlBVOHR4M3o2Y0Q0dUJqNzBNN2g5NFd5SXQzd1lfZk1IT1RjODFJLUF2a21HcWtXQnB2NXVWb3NzWVUyY2NmTzU2bDhSQm5iNGtQOGd3MzRocklRWFhnNTI2NkR3Y1NnV1I4SXk1djQwdkVUR0tzSFZIcGFlZG1iMm92U0ZiYk5zTFdzUkk4VHZvWk9BdlYtZ3c5WEc4YlFaZ1h4XzZWWkpuQXdvZlpJVkoyaHdOYW9aRjdqczlnOWJYT2ZVVzV1cWxB?oc=5"
   }
  ]
 }

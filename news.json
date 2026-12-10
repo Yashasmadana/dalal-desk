@@ -1,144 +1,137 @@
 {
- "updated": "2026-12-09T18:26+05:30",
+ "updated": "2026-12-10T09:48+05:30",
  "pulse": {
-  "t": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
-  "s": "The Hindu",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFoUm9GV09IeUZhbmtuM1BMMjFDU0NCaXJkWXMxNDh4TzBGNTloMElnQW5VMTFvekRNano3V3JNN0JmenpzOWxBc3FENkVCUXoyMmtrd3dGOVRTMTdtLU9hN1E0WFlMSUd3b2hPd2tQLWQyN1d1MTVTU05IbFgzSTd4VW4zSWtkd2NybnVtNXMyLTl2Rl9YXzlJNnJSV21UWm93RkdLX2I2djNWQ1NXYzd0M3l3cktuNEt0bzZUMXR6czh1djAtM2FKdG0wbDlWZFZXYWRMZFJXSF9oT3lB0gHmAUFVX3lxTE5fZFJSbXNZX0RFUTlvZFJkRWV4VmlxZTUyY2hSUUI4eUdZcFpzYjhqNmFkdTdPN3M2X0x4NE5YRkpuSzB2X3ZpZm1ZMHlSQnlxSTBHdlV0aFYtY05UYW5MdVBsU0VRUl9zNTF1ODYzZFRJRk1YT3lBOVlaT1RxTnVVVDd6b2Y5Q05yand1LTVVRUZ1dHVEaTRHOHZWZTNRcDJ6ZkkyN2xXR3l5bTIwRzFoVldRYUtwNVNqVXN3WExzdmowVXJZemZZaERnX3hlZDNDYXhxQVFpNkVHM3p4TTVlaEFMWDB3?oc=5",
-  "ts": "2026-12-09T18:09:27+05:30"
+  "t": "Opening Bell: Sensex Gains 28 Points, Nifty 50 Slips 27 Points as IT Stocks Drag",
+  "s": "Dalal Street Investment Journal",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVhKOXB3V1BzWUhudTBlaWVSZU50ZUZ6eGFjQXFYZHZickM4NFR1bVk0M21tTWk0RGpOdzYxR2RtdXlBRVFRVjhMaWRZVFdBaFN3d2h4bmpaaEdyRERZaXNNRm1Vemljd1BpSWZ0UVZpN0JjYnRzdmhRbXJVYlR5RS1hMXlOT1REdGVQbVR0MXBWdHBoNEVfUHZZek9Fb1FGU0RZLXJ1bE9wbWhxd2Vlamh4dDZoS2dfeUJISlFtNDZCa1Y0dXc?oc=5",
+  "ts": "2026-12-10T09:38:23+05:30"
  },
  "news": [
   {
    "c": "Markets",
-   "t": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
-   "s": "The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFoUm9GV09IeUZhbmtuM1BMMjFDU0NCaXJkWXMxNDh4TzBGNTloMElnQW5VMTFvekRNano3V3JNN0JmenpzOWxBc3FENkVCUXoyMmtrd3dGOVRTMTdtLU9hN1E0WFlMSUd3b2hPd2tQLWQyN1d1MTVTU05IbFgzSTd4VW4zSWtkd2NybnVtNXMyLTl2Rl9YXzlJNnJSV21UWm93RkdLX2I2djNWQ1NXYzd0M3l3cktuNEt0bzZUMXR6czh1djAtM2FKdG0wbDlWZFZXYWRMZFJXSF9oT3lB0gHmAUFVX3lxTE5fZFJSbXNZX0RFUTlvZFJkRWV4VmlxZTUyY2hSUUI4eUdZcFpzYjhqNmFkdTdPN3M2X0x4NE5YRkpuSzB2X3ZpZm1ZMHlSQnlxSTBHdlV0aFYtY05UYW5MdVBsU0VRUl9zNTF1ODYzZFRJRk1YT3lBOVlaT1RxTnVVVDd6b2Y5Q05yand1LTVVRUZ1dHVEaTRHOHZWZTNRcDJ6ZkkyN2xXR3l5bTIwRzFoVldRYUtwNVNqVXN3WExzdmowVXJZemZZaERnX3hlZDNDYXhxQVFpNkVHM3p4TTVlaEFMWDB3?oc=5",
-   "ts": "2026-12-09T18:09:27+05:30"
+   "t": "Opening Bell: Sensex Gains 28 Points, Nifty 50 Slips 27 Points as IT Stocks Drag",
+   "s": "Dalal Street Investment Journal",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVhKOXB3V1BzWUhudTBlaWVSZU50ZUZ6eGFjQXFYZHZickM4NFR1bVk0M21tTWk0RGpOdzYxR2RtdXlBRVFRVjhMaWRZVFdBaFN3d2h4bmpaaEdyRERZaXNNRm1Vemljd1BpSWZ0UVZpN0JjYnRzdmhRbXJVYlR5RS1hMXlOT1REdGVQbVR0MXBWdHBoNEVfUHZZek9Fb1FGU0RZLXJ1bE9wbWhxd2Vlamh4dDZoS2dfeUJISlFtNDZCa1Y0dXc?oc=5",
+   "ts": "2026-12-10T09:38:23+05:30"
   },
   {
    "c": "Markets",
-   "t": "Sensex Today: Sensex Gains 105 Points, Nifty Ends at 25,963 Ahead of US Fed Decision",
-   "s": "theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2wwVDdsbmMxeEFUNmlqTmZPS2dlcTV6alV5X1dtQ3Q2YTI3YXpYYXY0Q3VYUUxNQXVUVk5fQkJ4TWwxNkppQ3dya0h1dmtQdU82THdicW1yU1ppUTViclM0dTBwQ3N2b2tSc2ttNW9JN2Z4YW0xZzFiaXEyVVRoSnlRcnNJd1VTaFVKLUNzd3RXZlNQdl9WenoxTGZDeXct?oc=5",
-   "ts": "2026-12-09T17:56:00+05:30"
+   "t": "Mphasis shares fall 4% after ₹5,545 crore worth of shares change hands",
+   "s": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdk9wUnVVd09LUXFvRkswRzNJdGozTDE3ZG9zMUxKckdyNHM3ZHF5M0lMRlJlWG1YR29UaVkyUEhaNUYxbkJSeHJyU2J6VzJUaEs2c1ZUQ19sNkExYkduZGhsbWZZTmR5SnNmaHZBckZnUkxack02LW9OQVNQRnRZVWRnZkNid01lU0hCUk4xZWpBVGVUVGQxN084ci1PblJoQjhtX25UNVI3Vm9CVmhyMDFFajNNM3JqTXh6alpiQzdPaGUwUV9yVkltdW5NV2840gHWAUFVX3lxTE9kSnVjTGJXbWk5X1ctWWJ1MGx5R0dmel9SYmp3eVk1Mmxua0tYemplQVpvdWNKTG9wTkRNNWVrUW5lRFlUOHJSRkI1VndXQmtTM2Z3UzdqUVNlWE1SN2dLV1hQcHp6aWNwRXRzQ0g3eVczMlFuLWh3b1VaTnR4VGdEWm9hbDRZTHBvMVpxY01jell3bTVGQ3FzYVBqTVkwOVlCV0hFa19CeDVPZkx3SGsyTkNiM29Ud1h2a21GWWoySFd4c2thQ3l1MFlZTlNYYzRod3V2NUE?oc=5",
+   "ts": "2026-12-10T09:38:00+05:30"
   },
   {
    "c": "Markets",
-   "t": "Sensex rises 105 points, Nifty extends gains for fourth straight session",
-   "s": "The Pioneer",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0NHMThwVVZKdktGa2xrVUs5U1BrMUFnZFRfclNnWjM4VnN0Zm5NaGlacVYxdVc2WXpxb2JUX0ViekdaaTVDNVRmeTRDNXVpM0xkRG5oTDlkRmtQWmE1cjZqa3VpNEpLcGRVa2ZXM2Y0NDJtYm9YV0x6dnVRd2ZiVEQ5cWthZjYwYVlQZFV4bjZUb3VCMm82Z2tYdklIcTRoeUJ2T3I0TVXSAbYBQVVfeXFMTUc5RXQtdWNqVXNsdnJJbEEzRG8zd0pFUFhmWWdGMDluYWJRMHQxalVUWnNOQWhKM0hSdEdtb1FrWjd3eHdLNUFPNWtRUWhpeGgwT2NhSmN2WTBYNG10LWd3aXN6WGVpUlg1VmprS1QtaXEwbVdrNTd6dElRaEpTUkNmQUt5VE4yTGZfZ1BPVWJnRGdUSzl5aTZQRVpsMklBczRRSUNvTzlFR0pPd1RLWGppWlJ6QXc?oc=5",
-   "ts": "2026-12-09T17:47:14+05:30"
+   "t": "NIFTY50, SENSEX recover early losses after weak open on Dec 10; TCS, Infosys, other IT stocks among top losers",
+   "s": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQURiOTJ6cVVrLXp1am04UU9CV0w2WmVvbHVKNDFOY2wwLU1fcDN5WkZfdkx4THJCOUROUWxfRjloN1pzUWVkS2tISEJtUC1OS1BXeEVoQXRsU0Zzb1VqTDVUU3R5YjdLclVXZUFLZTR3QklhNEU1cExGRmZrVUdTRHVHM0NvRVlMcFhyNk5va3NWSlI2RzF4TGZxVnpWeF9NaTdsUFZvOURoMEhiSDlxd1RQRy0wajZ0dTVoNWhFT0ZXaVktN1ZmcnN5WTh2RTU3Y1RYdngxNXQ4Z1AzN0NPZFlVc2JNYkxJWGd3a0o1RVkxRUxEZUlOYk13?oc=5",
+   "ts": "2026-12-10T09:35:25+05:30"
   },
   {
    "c": "Markets",
-   "t": "Sensex ends 105.51 points higher amid volatility",
-   "s": "Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTnJzcHkyVVVwQkl5QUtSTUwtVEJRaE9KdHRLNVFDblQ3bVh1THA1a1I0YWRjUmk4MHdwYnhIbC1MckpFTU5JY0V6SXpYMWQ4SGVXS0w0RjZic3RWOTNQXzlyQTdIbnI0MTJnRFo5aXloWVFQMVdQQXRVWTZNMWF0Ujd3V01RNE8xcXp5OEJfU2pYLTNuY2NkTWMyY1l5RGVSV3cwRDVQMnBvdVBUZmoxM0lLYkl5aW9MSktZNmtGb0ZETllYOWJQNFlhb3Y?oc=5",
-   "ts": "2026-12-09T17:34:47+05:30"
+   "t": "Sensex opens 100 points higher, Nifty nears 26,000; IT stocks down",
+   "s": "India Today",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeFpRVFRHOTV1NGl3aENPSm9qSV95a285ZEN2WnVPMWMxcXU5bkJmVGo2cFo4MGg5NkVNZjdMNDU2ZTdSM2ZhcGNITkpVSUp0Umt2TDdPQjVDS0lFbDdrbVA2SUItbTB3MV82LWdobXFDQnRRTC1ZWE5pVVJmeGNIZk5tekIxTzVXbmc3NEVzWlRTanBieDhnNGIyU1lRa0hYNW1SV0FLaEFEZlRNM3Y4bFVSX3ZFZlYzWFo3Y2hkNXQ5U2d3NHNNVHFnU0t6Yy1vTmZKcUprSVVTdk12YWM1SVdOM2prNjdBUEx6Y2UySnlxYzdW0gH6AUFVX3lxTE96Tmp0azVfaWlIbHc4M3lLVUFfNThzOGdJaU5MYUp1X3pTbURKZzlXR3FJN2Q4SE1OUklmQ213MS1HbWRWaU44OVJmYU9QbTZ0ZGNDdVAtM0ppeW9lbHZmSHE4U2pKekVGUkRKTndQenlFMS03eTV2TGVRQ1BYalFqWEs0X2NTV0gzSHdySkYyTFdTN1F5b2c4RnpNZTJtNGNnWV9pZVdDU2FJdEdPakpkZkZKNHpTT2YxYjZHTmZFUUJsTkNKR2VWV19CRWZ4MEZWYURRTFg1UG9CSXFidk5zZ1VtUFdRaml5RGo0WTNqZHF0Q1lrUGxyVVE?oc=5",
+   "ts": "2026-12-10T09:20:41+05:30"
   },
   {
    "c": "Markets",
-   "t": "Sensex, Nifty Close Marginally Higher as Investors Await Fed Decision – Wednesday Closing Report",
-   "s": "Moneylife",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOGpyU2FTN0RJazNtSHpDZ3VoU3NrRXdZUEZZbWU1MXZfT3g5bGtmQUxfZXN6VnU4RXgtWjdJS2VfeXdma2hOSHZRX0t1a0NxT3ltMUFGOFR0akRBbHVkdVN2dGo3SjdIRkJoc2ZGQ1JzSlhNMVdJR1NucXo3aVo2S1FkeGlFMjl2TFdtdkVka3QteFRXYnB4ZURmQjRWZWtfNWpjMU9HWkhnNEZuTmczdDFEZW50cDRoaTFJVC13ZG84eDc0dzRaR3gyUE9Bazd2bkZr?oc=5",
-   "ts": "2026-12-09T17:23:36+05:30"
+   "t": "Stock Market Today: Gift Nifty Hints at Weak Opening",
+   "s": "HDFC Sky",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3loVDJCd05nX29LOTBLUWxmSzJDcTRaZEZKRzRnUjZaNlhrNG5DbXhOZFh1MllUbFVhQjY4UDB0LS1MZEhSOERMT0t0Ny1malVjdU9FYkRnN0ZIMHlhMEZEMWg1NTEwYXNJMllBWlNWS1FOWEZsSlVMa1RHVTVRUlVMVmdTUWN3RzNQRVk4TzhsMU42Sy1qX0Z1T29kLXhRcjdGWGQ1V3pHZ2NWcU85dm9vcHo3ZXM5bDk4M2EyaE0?oc=5",
+   "ts": "2026-12-10T08:59:49+05:30"
   },
   {
    "c": "Markets",
-   "t": "Share Market Today: Nifty 50, Bank Nifty | Dec 09, 2026",
-   "s": "Liquide Blog",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcFJZNFZSZDl1MGZoMjRmWFJ1VUoxSGFsQnYzMEV0aTduVFJTZFluMS1qWFBTMWFWeFd0d1hkLWR4eVhDLVFnX29MUGpIR0dPWFQ0R3BNOU5WZk5Xb1VKY0VURmhHM2VBNl9JbnZNUjdDdkJwNW0ySXVWSXcycXYzbXpBXzlGOGQ3NEFVVzJPUE4zak03Mzc3NTkxT25aWkI4M01Hb3k4aXA2alBOQnI3dE5XSTZfQmVGS2hVeVYyZGVKUTQ?oc=5",
-   "ts": "2026-12-09T16:54:33+05:30"
+   "t": "Stock Market LIVE Updates, Sensex Today: Markets Likely To Open In Red, US Fed Hikes Interest Rate",
+   "s": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5",
+   "ts": "2026-12-10T08:49:48+05:30"
   },
   {
    "c": "War",
-   "t": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
-   "s": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUVuVldEUWdJcXN3SGpJS3ZELXBzQTh2UTlHU3VvRUg3RWdzUlJ0b251VS1HaVMwc19KQjUyYjVfalFGZlZ3RmlVTzV5UHdhLVAwTWNDS1ZSd2RCSE1xNTVSV2VtUDZ6dUFJdGZ2bC04Rlp4eXJpMkpUY01jUHdvYk1DN1lGUkl2WnhYWG1rQ0NtQQ?oc=5",
-   "ts": "2026-12-09T17:00:00+05:30"
+   "t": "US urges shipowners to send more oil tankers through Strait of Hormuz despite Iran attacks: Report | Hindustan Times",
+   "s": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR05TT3IzcVQ0cm1hSWhjWGQtWWthekhoN25JSDBVVHpSV0FpQlRURDhDcFdsNndLYm1RRmxDR1VleFZyWlQzSWVXanpyVVplTnlNU0dmaGVHM0M2dW1Oel92NjRFMXZJUUVib3V6b3QxMXotVTFfOXhiOE93TTU5T3RQMndNTENUTi1CR3RpZVFvU01hLTEwSW1OTkhxYXlyQjRCMWwyYzloamEtdTV3YWp0Ui14Mkd6U29WS2h4LTZSRzNvOWxVS0ZORUw1T2M1ZmhaVGdUU0R2X21RbjZENnN1b1huYXliNXY0dmp1cFQ3ODZoak9KMDRIYmrSAYICQVVfeXFMUEQtNExjdm5rQ3M0ZXJZc09mZHJ4Q1ZYRnpWNENIc0taa1gzN2owX3ZxbThhVFB5dDVyU1pSZnRrYlBVOHR4M3o2Y0Q0dUJqNzBNN2g5NFd5SXQzd1lfZk1IT1RjODFJLUF2a21HcWtXQnB2NXVWb3NzWVUyY2NmTzU2bDhSQm5iNGtQOGd3MzRocklRWFhnNTI2NkR3Y1NnV1I4SXk1djQwdkVUR0tzSFZIcGFlZG1iMm92U0ZiYk5zTFdzUkk4VHZvWk9BdlYtZ3c5WEc4YlFaZ1h4XzZWWkpuQXdvZlpJVkoyaHdOYW9aRjdqczlnOWJYT2ZVVzV1cWxB?oc=5",
+   "ts": "2026-12-10T08:42:56+05:30"
   },
   {
    "c": "War",
-   "t": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-   "s": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1QmVZWGdwMzlUeUNVU0RPeHJJVjlGamFGV1FrUWJWdDlYd0JielFHeWp6SHBqbU01ZFpLLWlTZFVyTGNRQWJZeWFCVHhvNXNYY0V1OFFrelNSTkVzemxTbFlaOVRDX2wwdnJOM0pVbkVpRF9FOGNIVHZvTGg?oc=5",
-   "ts": "2026-12-09T16:51:13+05:30"
+   "t": "GIFT NIFTY futures hint gap-down open on Dec 10 amid mixed global cues; key things that could move markets today",
+   "s": "Dailyhunt",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOeVpEWkhiYnNtUlRSZ19XR1hpaFVXdVAzRXdidXhFYUkySEUzSHFHdW5mQjlHdFJpS2xPdXdXWHFnRmJQLVUwdGpaeENzX2Z6bDRCZW8zcnhEYzVrTWFTTEEwU0RuSmhoNWpzWE0zcGhnVVVfd3RfMHN2bjlCT1FZVGRqbVpNeERTaGRHYmZDMWpxaDh6MHdybGcwUGVNSmlEUmF0SmhCLTY1S2lITW1MRERXMWxfZG5UX1FiVmdqOVpSTFA2c0ZWbGFTTDU1MEc3Y0ZKUUthQlV3bVJ5MDZXaW9NOFlYOThVYTU0Yl9DUERPMEtXeFJ5d1NyY3hPNGlwV0pEdHlRd09aQkJUUzdhN2xMTjFrZUdWdVV3?oc=5",
+   "ts": "2026-12-10T08:40:30+05:30"
   },
   {
    "c": "War",
-   "t": "Nifty sectoral Titans: IT index rises 26% in two months; bank, pharma, realty follow",
-   "s": "Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYkN4WmpZaTR2cTVkdWFXZnRhWXlQY2REclUzaWozWERhbkVSMmg0VjBZQzNMX1hNdUM2WVRlMklEZmIxc2pScUNCeGl3YnNfTnZncnkxcVZqWTRHZUY2M095UXFYdzBfSjFaQzA0NjZ1dnMtRkhJT0N5YXVaWExoQk5Gc1VXTHhPcHVaWXdQakg2VDBYaUdqa25QODNOekI2RnZocUp2M3VmYjVDemZVOU1YZjdnTmJEekxrZDNXbENGOFQtTnVsNHBzbndZVXBZY1BPaWFVX2VSRnp1WWNhUlNxTnpYRjU40gHuAUFVX3lxTE5qa2FtZ25ZS0JfNWpxeWlEUUlPMm8tbVF6b242QWVaVi1Gd0VUNkFlY1lBVWRwUlQ3MkZhTm1OajJVdzYzeVFFX29kaHVyeU1GVEpaOEJPUy1xVGhqNURYclVKNm9kcXFLa3hlMkx6Mi1oMW5wQ1lWYzF0TzdEOWVJOWwxbXluSmlWOHdyUHZNRkJfODN4Tmk4TUNHSGMyTk9POVY2QkoxMGpHNGVnQnBaUTB2OFJqbFNlR0tnQlY1UTBpUDVCaXM4ZnlzX1lkN3NYbmo1Rmg0c2paLUZ0XzdwMFhoLVdWbnlXZXZnRnc?oc=5",
-   "ts": "2026-12-09T16:49:33+05:30"
+   "t": "Kotak Cuts HDFC Bank Weight By 90 Bps To 10%, Adds Adani Ports, Groww, SBI Life",
+   "s": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlhWLWhSNFR3ZWtpbkFvZER6RlV6LVNPR3JoRzlPS25KdW15YXZZbnJpN1RISXQxVnVhX2haVC1GelZ1T3Rvai1Jb0JHM1d1MkxCN2JiTEVQWmF3MHVib3RuY1RkR1VlaUxZaGNGOGpzWFp5OURMN2JSTUUxeExQQjV0RUpfQmEyemZWOXFHMWI5dHJVLTFLTGItNVVQZWdEUmQ0ZGs2Rm9yNlY1WjVhVDVySGgwWjFRaUdV0gHDAUFVX3lxTE1EbGJXTVNoUU4wMzVMVGJxVG9xdElQeE1jZ3FSbEk3WlFVSEhfUERPUlVRUVNYMkdXT2duaG5PQWdqNnpPUFl4OWo0T2g5VVhOajdzdUpFTnN2MVpOWUVJWGMweU44dGJKTzFkRl9iZzc4ZWtOSXBnMlFBTk5zc3E5RXpydzVicHZfSXAzSXZKdmdKeUxYcGljU25GUnZTR0MtOXNWOVAyZWJOOXVLOGxPQUJZWjJSaXRFSS1HOUExVE5ORQ?oc=5",
+   "ts": "2026-12-10T08:35:44+05:30"
   },
   {
    "c": "War",
-   "t": "Stock Market Today: Sensex Gains 285 Points, Nifty Holds Above 25,900; Rupee Weakens",
-   "s": "theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHZ3dlBuemFEdFR6Nk9YOUt1aUpOM1dreDJNOThnNjFMdHpWRjI0cURrLXlPZlRjSzl1ZmdQVFpmeHVfMkFYQmtQZVB6cTJqcWJOdGphZm1hLVMxS3Zma0piMkxCNDlPTEYzZWhnSTVBRktsZXlFenNBTl9RbGdqWWpFT0Jfdw?oc=5",
-   "ts": "2026-12-09T15:39:37+05:30"
-  },
-  {
-   "c": "War",
-   "t": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
-   "s": "The National",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
-   "ts": "2026-12-09T15:22:56+05:30"
-  },
-  {
-   "c": "War",
-   "t": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
-   "s": "Profit by Pakistan Today",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXV4M1VDUG1EM2ZqWk5CODBuLU01YkVJM3RzU3Y1S0VBMGd3NENpTzY3V0V1UFRtalp2OGJMUlVmdEZtY0xaRjdVeW1SQUdaeFBXOHlEbTlGUU4wNGktNHRIYS1ZZWdRb2EzNkJIX3hkUmlyVmpjYjhhenE1SWVudEVBVzBMWmFzeXZ6cDlBemptSl91SWczVzhDM1E4N0huY2VpbXlSdFpSSGFPVWFSR0tPb0I?oc=5",
-   "ts": "2026-12-09T14:02:56+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "Vaishnaw makes India’s electronics case in The Economist, BBC tracks high-stakes whisky tariff dispute",
-   "s": "ThePrint",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN1VhY2xzc05GNF9ZNXRuMjhJajRrYURfdGp0Y3FWbHA2S2U1NzdVUUZwT1JYNnlPeHJ2OG51cXAteFRkSHVKbEpjZVNLOGU0WTdLV0JUM1ppWWpaUEZtZ3k1RW9zendkdzJLZG5KOUduQmZjN1pmY19aY3pwbXNmU3NhWml5MEZzM2tnQV85d3dNcmw4WTUzVFBXWm42RVhhSDVXNnRwREZqLWxWLXk1dzBqVmRDQUJ3czJZTS0zTm1ienBuNzJYRkxYLUstRlpzbVIxNHl3eHFGUdIB3wFBVV95cUxPUVhYNTRlOFJpdk9mUWhYQy15YWh4RDRkYmdhd2pieERxaGhwaWJyaURvS0FtMEhZS2NVX3RpdHBJS2NwaUNtNlhlSXBHZHlnS1VqaE9lMnJURWxjUTUzWnJBQTBUWmpIUDEzVUdZb2pGWWVGTDhuMG9jM1BzbmVzVHhwZHE1NENBRW9hemp3dm5WVnhGRnV0c1NUaGdMZVFJZTFzUHR3aDlpMDFMOTVJUnMwelRvM3pDM0lMSWNvVzNrdXZ4Qm04QjVONFdjc3N2elpmbG1aWkVkQjVRZi1Z?oc=5",
-   "ts": "2026-12-09T16:00:50+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "PM Modi's West diplomacy push: What it means for India’s trade deals with Canada, EU and US",
-   "s": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZkh4VV9QbWdpLXVSNFhVQ3MzdkFuQ2ZzLWw2cTlsMHdpQ2RJb3poeE9YMFdTN3dPNDhPcFctaG9lTXVRTF9zV0x2RUp2VzVyekdwdnVNVFRSa01NVll6XzJ4UUVBY1k3ZjNFTlFpQnlOTzJoTG51U1h3b2ZqaE9uOW15MnBmYzllZlVUNkxRNXF2eHc3QWllRVBocTNlWEQtSm8zTndpZXROeXhIVEhVc0oxTlhzTTZ6QlRJeko5NU5KbmlPVUI2UlFxTGR4T0JSSU0zYW5HdkNOa3VESUNESXJJT0YtNHZMeXc?oc=5",
-   "ts": "2026-12-09T16:00:06+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "Six Days, Three Trade Deals: India Eyes Pacts With US, Canada and EU",
-   "s": "LawStreet Journal",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjhjb244dkRDcExMZWVtQjFGNm1XU0M5ZWstMk5RRmZ6TXpHeHoyazh1ckdvY00xWDZuM0RlOEhKVWRtelBUakV6Z0tzeC1meFU5YndOdnUxQzV1MHdDbmZkQWRWaDZBVWFPNm9SQ3d0LWJ0NDk3dXJpX1ZsNUljWUs1U0gyalBpazFBY0NKcHFtcFhLU1R6Z1Q5dzF6WURTcnc?oc=5",
-   "ts": "2026-12-09T15:44:56+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "Explainer: Prime Minister Modi’s Four-Nation Tour and India’s Push to Deepen Western Partnerships",
-   "s": "India's World",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY19aTjdJMmRfTlJJNHdlOHlQYmI5ZHR1OVJuZXNWYUllY1FOUGlTQkZkNFBueTQzOTdSc3BNb28taHVZVkJURGNoRDhhR0gzWTNoc18tTnBVTGYtMzN1bDYwbDRqdEhwMjhnRXhrNG10YldWY1ZvdHhvVzFZSDlqRVpKUXFBcnZOMzJYWUI5MTdDMGNPWjdxY3VwODJsQ1c4ODFyZmJYTzNybHBvcGxzR24xQ2dRdlUyYnc?oc=5",
-   "ts": "2026-12-09T15:05:18+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "VP Radhakrishnan, Romanian parliamentary delegation discuss strengthening ties",
-   "s": "The Hawk",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzdkTEgxRGo2RHVJZVBUMGRESW1JcGFsU1FOU1dUU2FlSkFmUzZLT29yTklUTFZwOXBpbkxsdDVaTTFZRkptS0pKb3hIdjU1Q2RtbmhTYnlsbFR1TUM2NEl3Wk1YTVRaNlFKeG42aExTR3d4MVVQaF82clkzVGcwQkxWTEhoenVzYTdXVDY4WlVsVlB6WTAzNEtwZm1Salpyazc0SmU4SzdKcUVMd1JMU0o5Q0ZBR0kwZkpTTkxhVHpmR2ltLW1yTQ?oc=5",
-   "ts": "2026-12-09T14:04:47+05:30"
-  },
-  {
-   "c": "Diplomacy",
-   "t": "Astro Analysis | Why PM Modi’s Next 7 Days Could Be His Toughest Test In Dealing With Trump",
-   "s": "ABP Live English",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2U4dWQyWjBJWXZiTnJrLTBEbk9fdGNLc0xzbjNhUTZCWjROYktVUlFtT21SZ3BlV0VnTzVURHRJQU9DaFBncGYyUWtDUEl4UlFjNU5tblgtb3BYNS1tdkVKNlBMQjJiMHZXRzA4U2dfaVp1UWFINDhyWWREanR4WUlPWVJfRzZ6d1dDWVQtbzh2V2RQdGZtSGF0aHhMS1BaMTdLLVRWVW9GLWVkRU95SUNkMFpKbG9fSndHNHZFLXlDY3I5M1NF0gHMAUFVX3lxTE1LLWg3REp0RTBEZlp4aFQ1YlVpUTdVWHVXakNDZFdtYXZUN2hyZmw3aGR6dmIxLUNvY0Y3Q0xOUEJqR1BWd0lRS3ZKM3VIMXVWUGxTRXk3RzdTUFFKZVpYbXIyR0dHVlhyMVQtQnZJUGhPcHhMb0hfZ3pvSUZiX2c2TWNqem03VVJrel9panlmTHdoRzFfaUxYZ0hpVTFuRkVfODN0V2ZpUUU4UzFvWDM1ZjBCQUhJTmxPYTQ1T1d0SklrenZtdUZaRkh4Rg?oc=5",
-   "ts": "2026-12-09T13:52:56+05:30"
-  },
-  {
-   "c": "Rupee & RBI",
-   "t": "Rupee rises 3 paise to 92.61 against US dollar in early trade",
+   "t": "Oil Price Today (December 10): Brent crude below $90 as rising fuel inventory outweighs fresh attacks. Wha",
    "s": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSU56UGJxZVJMdWVXcVMyRDV4azhIbk1PMEIya0x6Z1IweHphWmxMVTdwR084dFNrQkFTcm90NjZsODEza2d0MmdsVlIwRHk4VVJxMFNjSFNaR0MzcnhsQnVuT2R5OHZGWlZNbVdHQS02aENkcHJkUXhLbnFDMkNfOXkwZFk0enhPVFNKS2lxOGN2ZWRtZlZLVUtDckJULTU1cll3RER1SnlidFA1R19ER0dvRjZaQ2hfRU5XY2N2Z1dSc0J3aUVjbkVOTzlVWXdYX0FJMDZ6MzdGNlV5X09yenlEWnBrbW9FTll2ZWNYY0tfd2dNUVVtQTVXay1oYXUzejA3azU0SmhTaEhtZ1pwb3VqYXAtSzlQT25VeTY1TEp6RThTZ1g3Z2I2Z25wX21ZSXk2U19ySVJKaHRRU2N1cdIB3AFBVV95cUxOR0gydGRCNGItQ0xfNDAwbnhyUE5IcUlGSUw3RWZLdTZqdGlVbk1GdExoYTVQRTUxWTR2dFljcVQzSWRzdU5FZVRzbFp2UVdtbEV1VW05bUZZQjMwMlZLMU13V0ctblBHNHh1WXkwbjNaajRLVWtOUURNWURGUzh1RlNCVGJnVk9uOFRCQ1cxRHR6dUQzOE9UVGNYWDd4SnRVQ2JuMDl0OXZsd19uczQ5Y3E2eElpajI3VTVDX1lFR2lWOE5tYmV4bmgzMTJ5OFh5WG94bGJXSDF3MG1B?oc=5",
-   "ts": "2026-12-09T10:36:31+05:30"
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWDlkTmFPeGNScFhKMk9ScVJOZ1J4SVcwMnZoRzU3aXFaX1kyazRnWFZJQ2NVYkVPbVNkRS1uVEJ2VGZJRTg2ajJ3OFYzX1NMZzdzRENOTE1CWmJ1bER4NGJ0VllDTE1EcGlhalpmZlVpZXlPeG1TcFFwWU1zNU13enZ0cDItX0VERmJWbzUtdFUtbUFQU1RsNS1WRXVWcXgwc1NuVU5nOWpLYmJNSUhMQnpyY1JOVDNjV3E0UE5VcGxnLXFxenJaSENFdWgwdHhvaEJ6SUtveDg4V2JrV0w4Z3ZGdlMzQ0U0UkxEWXhBb0ZFNFdfdlVXb0tXVFU2SzZxc3NGR3lMTVRtV3FEanlYVnFpNHpSLUFEa05XaG8tOTE2VjZoQXE00gGsAkFVX3lxTE5mSjBVc0FLTFJ3MzhDRk1admlERFRvV18zeWZmcDN2aXZCbURIUDRSTVBKODRwMW5KWDlKbTlGTHNrWVVUdVBQTDVnQXlfNzVKUzFUVEZHbWZpSTlyWkxmaW94ckdzdl9FUzByZ1ZsX0J4YzlmRWtqUUVQMjVZOVByOHNZemFfUmR2MkF0cnU0RUF5TFZLcHVVUHRvVExxWFZodGZiN3RCcmU3Q0R3QjdLaTJORDVsRXY3ZFlPZDYzSEVpZEhOTEUxLXZkdzNRZmh2cXdFM1QwR1hKMy0wN0tLdkRrV0liLVV1Uzd5SVM3b3JCdTRhWFc2ZDRuNWdEeXNhTVBGUmlKNFN5OTdRaWpZbUhQTkJNNVZJc1dGRElwZlJvVFpKdlIzeWVFdw?oc=5",
+   "ts": "2026-12-10T08:08:19+05:30"
+  },
+  {
+   "c": "War",
+   "t": "BofA sees gold struggling to hold $4,000 as Iran war oil shock keeps Fed hawkish",
+   "s": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWxmVFBNU0ZLZnRlbVNTMVhtWkEwTVJ4TlNRM2xVVERuRFdkN00zeVNwRHpncmJrTzZOdk5fbVlRYm56UWpKQzVqX1BPYTVmQmN4clZmWnB3UFI3dFE2a3RIeEFwWGtxTWh3cmRFLXk5TDNGY3FqelowUERFNFJScU5hYzRScEsyM2JHS2V1LTVxbDVwQjBBbDdVcFlXRV9HNjlJZ080anYxNGEzZmNRdU1tU3E4OEg2dHc?oc=5",
+   "ts": "2026-12-10T07:09:50+05:30"
+  },
+  {
+   "c": "War",
+   "t": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
+   "s": "The National",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5",
+   "ts": "2026-12-10T04:44:50+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "Vietnam, Indonesia on Cusp of Concluding Trade Agreements With US",
+   "s": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmVfd0o0cXBJUmFXVXV6N25zcTc3a0t1YmppQTdKa0tvZkhHUWI2TFdsRjJPR29YQlJCT0N6Z29TbnJBTVdWVDhTWTEyU1puUU5hdkpGdFllU1kxQlZFcjd0VlZDZE1zY0N1TEo3TkwtdXFuRGlHY29KMGFvZVBoSWpXNEJGQkdzdzFhNml4WER0NklBLVEwRmpudVhMZw?oc=5",
+   "ts": "2026-12-10T08:30:42+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "Trump Tariffs Give Modi Opening to Pursue India Trade Deals",
+   "s": "www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nM2Vzbm91bjREOFptWHVzTGc0VUtCdFJ2cTNMYWlMNDZkMjFMTUl3eDc2YkZ6UHlOWUhPTmhySzFOVGJ5RVcwWDlwbm5zQVV1c1JiOFZNOVNvX1U?oc=5",
+   "ts": "2026-12-10T08:17:00+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "US-India trade deal not on G20 agenda; Rubio says talks need a few more weeks",
+   "s": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOW9vUXk1bzNUcVRuSWU4RnhCWE85ZlVNVTZvZlIwX2ZNcF91eXJDTU9hU0hvbEc5V0JwRWJodGZScVBQWjdFdTF6c3FWel9kbW54OUF5ZWFIdXRsVlYxRkUwbzktUkJseFhuaXFzRXdrdWRoTk9kMGthbTk0eEk5M044UVpGZDJDdThZOUtDZnlHajMzczFaMGZhQ0R4OFNMWm9YUEdNWmlSa2YwVElzYTZDczI3Q2JXZDlod9IBwgFBVV95cUxNcUJuN0hDdmVfTzNQRmZFeWRmeUVJV1lzYTVmV3pzUnNoVDVVREFHbHJYbENZa0hYRDlIUENoamRzMDlQbGNQRkhEdXJFYXAtdThtN3V2NjBrbGo1Y21oZmVWNUFlMFBhTDFXU3YtX0M1eVpGU2g5X3d0YkRnbnpER3BFYUh0bjg3NjJ3dzlBeXpjYXg4Tld4SmlKU2tWOVVyRGNFVW5oS2E5S0J2RURyczFsMnUtRU01aU96ZlZDWnFuQQ?oc=5",
+   "ts": "2026-12-10T07:42:25+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "Rubio says India-US trade deal 'unlikely' to be announced at G20, shares optimistic prospects",
+   "s": "Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ082c2xlNVBPRWNrM1VFUFRubHNId3dvYy0tbUlZTlRDOGttN0JpV2hwZDZrZVN3dlZEVEVzYWNTZ1dZRVdHMjJnRnVNTWxPcnI5N2ktemprdVZodzdlTU9TQWNtdGwwQ0hFZHlTN29xbkhwSGNyV3JCcGVlRVVBampYRnBwQ1Y3eDg0T3N5UUw5bUthU3I3VWIwdXNBVnByaW9ETGlXX1ZCMEtpenVpMEk3elAyUVdrMTlJOVRLR0FtYTVjRF90d3FrcE5MVU00a1BITFNDONIB1wFBVV95cUxOZ082c2xlNVBPRWNrM1VFUFRubHNId3dvYy0tbUlZTlRDOGttN0JpV2hwZDZrZVN3dlZEVEVzYWNTZ1dZRVdHMjJnRnVNTWxPcnI5N2ktemprdVZodzdlTU9TQWNtdGwwQ0hFZHlTN29xbkhwSGNyV3JCcGVlRVVBampYRnBwQ1Y3eDg0T3N5UUw5bUthU3I3VWIwdXNBVnByaW9ETGlXX1ZCMEtpenVpMEk3elAyUVdrMTlJOVRLR0FtYTVjRF90d3FrcE5MVU00a1BITFNDOA?oc=5",
+   "ts": "2026-12-10T06:55:48+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "India–UK CETA: New Delhi has London over a barrel on Scotch whisky",
+   "s": "Lowy Institute",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXRKTGlSOFpocGdRdHZDaFJPd2l6bDRSTnowNVoyY0lvWTU4b0RhRGZ4Y2xGSXNnWG1GV2lYRk9hSGxiN2tPajBnX2RrR0QxZkxxdlNOc0p0Y2lxenZrc25rZjVVUWp1R0ZIRVBLZlo4Rm9yNUVtX1kzdksyaEtzcG1hRXJkMEg4SXowNzJfN3dMX0hZNDFfRVF5RURfS245S3BQLXBodjMyeUkzeXVYZw?oc=5",
+   "ts": "2026-12-10T06:27:00+05:30"
+  },
+  {
+   "c": "Diplomacy",
+   "t": "BT BIG STORY | From 'mother of all deals' to many deals: Six days that could reshape India's trade",
+   "s": "Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHhkWFl5YXc4MEVXX1NTRk9ndC0yTXlQREdmaFFhcXBHUUxKcVRHYzNIWm9ia2lpeFZCYWQyczEwVlZaMjVndFc1d0N5NnVOb0tXWjZyMFVHOWhBbFFGVDJaRV93M0xoSTl0SndpSVdjRVVydnpZc2RoVjJCcHdJV09JbmxMSm5CUGpaMzlTV2MwQm9xUU1NMjhqUi0zLUV1dDBXMVBoRzF4bjhxTUtUU19hNi1vanBickJiaURxcE1oZXpFRXpPREIwVlJBbDVzd3Zhb2gyQ3VrbU0ybDI3R01hdjhyWWY5ZTRKbWFfSDZpQdIB9wFBVV95cUxNRVNwcmx1eWZ2ZmEtVGY3OHlGNHBZTFNzdGFfUDdRZTRXb2lMSjRJSjhtMDI5MmphczhpRlpxUjJaMl9VMXdLNHhKUWtvSjI0YVVRUFNPNWlyT0ZHYkNCSzJKOFJ4dHlKdEpnd3JackVOS0ptZXN6OGlUcFdVcWVWTEVKYlhSMHlDODFHVGpneTJuWFhTczlrb3dWX1dESmZjUFEwRWJKRUhnVlZOZUt2ME5UcmlBbDZTZENjd1JfOTRpVDRCTk5ndUJfM0FBV01lNkU2elF4S0s2QmhycUZNUG82UDlfMGRHYVVwMVlmaXcxNFRybXVv?oc=5",
+   "ts": "2026-12-10T06:00:08+05:30"
   },
   {
    "c": "Rupee & RBI",
@@ -174,6 +167,13 @@
    "s": "Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVDBuUDFtTHdrQ0UtbTdYS3NmUm1iaGlmdG5NM0hfTXRaYklGUEVsRWhhVmJtWmtVb1pPTkpfSFgzdnd6SFdTc1ZpdS1ad3JvMTVIOW9PcVQwcjNIU0RXbTBSQWtzR2tBYU5ObGRSTFNjek9McGMxVU1RcUsteG1pRkpXS3I1MVhIeHB4aHRVUVZTTmZGWWFfaHlqQjJJR3hFVWRPM3dEaEItQkNhOUdHeW8yZVpxZi1VR3dJanNfWTRfcWZMTzA5dmEyd3FrZ2kwUTFZ0gHYAUFVX3lxTE4wcWFsdThuSkZ5b2w3NEhWY0owUTQ2bWQ2QjlHVTlkSDN2XzBTd3NFLTREbERvbHlmUEJDc0MzRU81aEg3bXJMWUdRVG1VR3dIZFhDX3BXc2JibnkxS1JsUDhqanZqc2t0Sm5iYXBZM0NOZlBUNWtPTHJDa2QyeVNEZnJpWDJqOUhKVUlYZFo1Y0VjYU1pZWJnSmZCZWJiOEwzU3YwSUp4ZEJDam94eFk0TkQwUlozQ2pEYXA0NWp0cnJRbGliR2hvNU12dTdRVXdDX1BvUkNlNw?oc=5",
    "ts": "2026-12-08T10:48:27+05:30"
+  },
+  {
+   "c": "Rupee & RBI",
+   "t": "RBI gives FIIs wider access to corporate bonds, but are they enticing enough?",
+   "s": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT214TDFKV1pIT1FMRDBoOTNVejZVckRUYXg3Y0RONEQzUlJYMkVPR0dCMVdVSjlCbmctcTF0VTJYVWt4SE1FTjN6aFk3TFg2Y1hxX1NJYVhmVFhmTklUa0hVaDc3aWljVHh2b3gwOVRrNmk4Q3pUcmtULTF4NmhkTnk1UTFLWDQ1dlNJa1VIVVlfdlFuVXNsODJJNWI0bVotMlpiejJNMGtkcV9PYnlWd0FEdkNPT2NBejZXdFdFekV2RzRPWmJ2Zlh6a9IB0AFBVV95cUxOb1Zkc1ZXVTlMd0FOQnQ0RTF2RDNuMENpME9yb2t1b2FidG1rMndrcHduR3JlWWZycGJ2VzZJRHRyVTlyVDc0dFA4SVlyZVNJUjVFVUNLWVh4Tkp4WHFNU3lPRVJ1U1A4WHlWeGNqY3BtOHZ3b050YjZsdHhfbHRKdjNZYm42OXVpUmx2SGxoXzRoZ0x6a044d2REZVlXQk9QVVlLeHZzd2JDTVI0a29jWDIyWnNjLXZNdVo5VWtoRkVHalZ2eVB1WDJpUXZaenVL?oc=5",
+   "ts": "2026-12-08T08:35:57+05:30"
   }
  ]
 }
