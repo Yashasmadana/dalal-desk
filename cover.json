@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-10T09:48+05:30",
+ "updated": "2026-12-11T12:10+05:30",
  "issue": [
-  "Issue 33",
-  "Market close · Thu 10 Dec 2026"
+  "Issue 34",
+  "Market close · Fri 11 Dec 2026"
  ],
  "h1": [
-  "Streak",
-  "snapped."
+  "A quiet",
+  "session."
  ],
- "deck": "Nifty closed at 25,896 (▼ 0.26%) and Sensex at 84,710 (▲ 0.23%). Over the last five sessions Nifty is up 1.0%. Brent crude is near $88 a barrel and the rupee at 92.56 to the dollar.",
+ "deck": "Nifty closed at 25,694 (▼ 0.10%) and Sensex at 83,778 (▼ 0.07%). Over the last five sessions Nifty is down 0.0%. Brent crude is near $87 a barrel and the rupee at 92.75 to the dollar.",
  "stats": [
   {
-   "v": "84,710",
-   "l": "Sensex ▲ 0.23%, Thu 10 Dec"
+   "v": "83,778",
+   "l": "Sensex ▼ 0.07%, Fri 11 Dec"
   },
   {
-   "v": "25,896",
-   "l": "Nifty 50 ▼ 0.26%"
+   "v": "25,694",
+   "l": "Nifty 50 ▼ 0.10%"
   },
   {
-   "v": "+1.0%",
+   "v": "-0.0%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 25 rose and 55 fell. HAL led the gainers (+4.34%), while POWERGRID fell the most (-2.08%). Bank Nifty ended ▼ 0.23%.",
-  "Across markets: Brent crude near $88 a barrel (-5.6% on the week), the rupee at 92.56 per dollar (stronger on the week), gold near $3,807 an ounce.",
-  "In the headlines: “Opening Bell: Sensex Gains 28 Points, Nifty 50 Slips 27 Points as IT Stocks Drag” (Dalal Street Investment Journal). “US urges shipowners to send more oil tankers through Strait of Hormuz despite Iran attacks: Report | Hindustan Times” (Hindustan Times).",
+  "Of the 80 large stocks this page tracks, 24 rose and 56 fell. TMPV led the gainers (+3.84%), while ADANIGREEN fell the most (-2.66%). Bank Nifty ended ▼ 0.41%.",
+  "Across markets: Brent crude near $87 a barrel (-4.6% on the week), the rupee at 92.75 per dollar (weaker on the week), gold near $3,669 an ounce.",
+  "In the headlines: “Sensex and Nifty Remain in the Red Amid Volatile Early Trade Despite Recovery from Session Lows” (Hindusthan Samachar English). “Brent falls to $88 as US House votes to curb war with Iran” (Antigua News).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼6%",
-   "p": "Brent is down 5.6% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼5%",
+   "p": "Brent is down 4.6% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.56",
-   "p": "The rupee is at 92.56 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.75",
+   "p": "The rupee is at 92.75 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "US urges shipowners to send more oil tankers through Strait of Hormuz despite Iran attacks: Report | Hindustan Times (Hindustan Times)",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR05TT3IzcVQ0cm1hSWhjWGQtWWthekhoN25JSDBVVHpSV0FpQlRURDhDcFdsNndLYm1RRmxDR1VleFZyWlQzSWVXanpyVVplTnlNU0dmaGVHM0M2dW1Oel92NjRFMXZJUUVib3V6b3QxMXotVTFfOXhiOE93TTU5T3RQMndNTENUTi1CR3RpZVFvU01hLTEwSW1OTkhxYXlyQjRCMWwyYzloamEtdTV3YWp0Ui14Mkd6U29WS2h4LTZSRzNvOWxVS0ZORUw1T2M1ZmhaVGdUU0R2X21RbjZENnN1b1huYXliNXY0dmp1cFQ3ODZoak9KMDRIYmrSAYICQVVfeXFMUEQtNExjdm5rQ3M0ZXJZc09mZHJ4Q1ZYRnpWNENIc0taa1gzN2owX3ZxbThhVFB5dDVyU1pSZnRrYlBVOHR4M3o2Y0Q0dUJqNzBNN2g5NFd5SXQzd1lfZk1IT1RjODFJLUF2a21HcWtXQnB2NXVWb3NzWVUyY2NmTzU2bDhSQm5iNGtQOGd3MzRocklRWFhnNTI2NkR3Y1NnV1I4SXk1djQwdkVUR0tzSFZIcGFlZG1iMm92U0ZiYk5zTFdzUkk4VHZvWk9BdlYtZ3c5WEc4YlFaZ1h4XzZWWkpuQXdvZlpJVkoyaHdOYW9aRjdqczlnOWJYT2ZVVzV1cWxB?oc=5"
+   "p": "Brent falls to $88 as US House votes to curb war with Iran (Antigua News)",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXVmNG1mSGM0RDNieTRTNnUyRy0zanBLMTVCOGtJVjhBMEhkSlJxQjNSd0kzQktqWHN5M0xlaHRFdEF0Z3d3YklRbldJekNHbW5UUkM0V2Q2MG9faFdGd2hUR2hJNG1CTHlmdmRoRlVmWmRJa002T29Ob05XRHYyZGtQLUZlZzh5UHlxUHNCM2VqUmp0dlNR?oc=5"
   }
  ]
 }
