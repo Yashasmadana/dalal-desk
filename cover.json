@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-11T12:10+05:30",
+ "updated": "2026-12-12T12:07+05:30",
  "issue": [
   "Issue 34",
   "Market close · Fri 11 Dec 2026"
  ],
  "h1": [
-  "A quiet",
-  "session."
+  "A good day for",
+  "Dalal Street."
  ],
- "deck": "Nifty closed at 25,694 (▼ 0.10%) and Sensex at 83,778 (▼ 0.07%). Over the last five sessions Nifty is down 0.0%. Brent crude is near $87 a barrel and the rupee at 92.75 to the dollar.",
+ "deck": "Nifty closed at 25,922 (▲ 0.79%) and Sensex at 84,605 (▲ 0.91%). Over the last five sessions Nifty is up 0.9%. Brent crude is near $83 a barrel and the rupee at 92.42 to the dollar.",
  "stats": [
   {
-   "v": "83,778",
-   "l": "Sensex ▼ 0.07%, Fri 11 Dec"
+   "v": "84,605",
+   "l": "Sensex ▲ 0.91%, Fri 11 Dec"
   },
   {
-   "v": "25,694",
-   "l": "Nifty 50 ▼ 0.10%"
+   "v": "25,922",
+   "l": "Nifty 50 ▲ 0.79%"
   },
   {
-   "v": "-0.0%",
+   "v": "+0.9%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 24 rose and 56 fell. TMPV led the gainers (+3.84%), while ADANIGREEN fell the most (-2.66%). Bank Nifty ended ▼ 0.41%.",
-  "Across markets: Brent crude near $87 a barrel (-4.6% on the week), the rupee at 92.75 per dollar (weaker on the week), gold near $3,669 an ounce.",
-  "In the headlines: “Sensex and Nifty Remain in the Red Amid Volatile Early Trade Despite Recovery from Session Lows” (Hindusthan Samachar English). “Brent falls to $88 as US House votes to curb war with Iran” (Antigua News).",
+  "Of the 80 large stocks this page tracks, 53 rose and 26 fell. TMPV led the gainers (+3.35%), while DRREDDY fell the most (-3.47%). Bank Nifty ended ▲ 1.07%.",
+  "Across markets: Brent crude near $83 a barrel (-7.5% on the week), the rupee at 92.42 per dollar (stronger on the week), gold near $3,744 an ounce.",
+  "In the headlines: “Weekly wrap: SENSEX gains 1%, NIFTY50 ends at 25,921 this week; large-cap stocks outperform; check top movers” (Upstox). “Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know” (Dailyhunt).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼5%",
-   "p": "Brent is down 4.6% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼7%",
+   "p": "Brent is down 7.5% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.75",
-   "p": "The rupee is at 92.75 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.42",
+   "p": "The rupee is at 92.42 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "Brent falls to $88 as US House votes to curb war with Iran (Antigua News)",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXVmNG1mSGM0RDNieTRTNnUyRy0zanBLMTVCOGtJVjhBMEhkSlJxQjNSd0kzQktqWHN5M0xlaHRFdEF0Z3d3YklRbldJekNHbW5UUkM0V2Q2MG9faFdGd2hUR2hJNG1CTHlmdmRoRlVmWmRJa002T29Ob05XRHYyZGtQLUZlZzh5UHlxUHNCM2VqUmp0dlNR?oc=5"
+   "p": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know (Dailyhunt)",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNZzU0NG9FdnI0SUU3OXNHbjh6MG1GM0ZWYUVsaWVFa0FrekZUejJrcldYLWxqeFo1d0ZiUGkwMmV5N0pfcEJjX1VLRndISjhnUWlBYzBPWm9ReDdhT2NCeFE2V0ZjZENmTUhBcVBDbnJiZ0x2M3ZmMGdwaFZUNXlQaURZaW5TYzdvR1NOcndfUldudE9JWVVuS3JLemViYlZKdXozYlZsUy1OZkFub1RQWHB6LWgxVWxkZk01dkF3dENJVkFkekNsRXQ1NnZhaXVrX3RlZGZsQUN4VWpxREEwN1pmclpaOUpCSWRUSHEzQzczc3JJeEh2aFVOQzBNbEtqMmNUUks3VGNoOVVvNkJVcnY3VnBsVDBwak5oaVJmSnZHdjRtUlNhOE1qNnRiUnpjS0Fudk1tTWFnLVJyZnJib2RSTWR6S3pfUG83ZVAtRXFDaURHNF92Mw?oc=5"
   }
  ]
 }
