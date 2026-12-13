@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:07+05:30",
+ "updated": "2026-12-13T10:47+05:30",
  "issue": [
   "Issue 34",
   "Market close · Fri 11 Dec 2026"
@@ -24,15 +24,15 @@
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 53 rose and 26 fell. TMPV led the gainers (+3.35%), while DRREDDY fell the most (-3.47%). Bank Nifty ended ▲ 1.07%.",
-  "Across markets: Brent crude near $83 a barrel (-7.5% on the week), the rupee at 92.42 per dollar (stronger on the week), gold near $3,744 an ounce.",
-  "In the headlines: “Weekly wrap: SENSEX gains 1%, NIFTY50 ends at 25,921 this week; large-cap stocks outperform; check top movers” (Upstox). “Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know” (Dailyhunt).",
+  "Of the 80 large stocks this page tracks, 53 rose and 27 fell. TMPV led the gainers (+3.35%), while DRREDDY fell the most (-3.47%). Bank Nifty ended ▲ 1.07%.",
+  "Across markets: Brent crude near $83 a barrel (-9.4% on the week), the rupee at 92.42 per dollar (stronger on the week), gold near $3,744 an ounce.",
+  "In the headlines: “India's $814 billion stock market comeback faces fresh tests in 2027” (Business Standard). “Oil prices slump 6% to lowest since August on easing Iran war concerns” (Business Standard).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼7%",
-   "p": "Brent is down 7.5% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼9%",
+   "p": "Brent is down 9.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
    "h": "Rupee 92.42",
@@ -40,8 +40,8 @@
   },
   {
    "h": "World",
-   "p": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know (Dailyhunt)",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNZzU0NG9FdnI0SUU3OXNHbjh6MG1GM0ZWYUVsaWVFa0FrekZUejJrcldYLWxqeFo1d0ZiUGkwMmV5N0pfcEJjX1VLRndISjhnUWlBYzBPWm9ReDdhT2NCeFE2V0ZjZENmTUhBcVBDbnJiZ0x2M3ZmMGdwaFZUNXlQaURZaW5TYzdvR1NOcndfUldudE9JWVVuS3JLemViYlZKdXozYlZsUy1OZkFub1RQWHB6LWgxVWxkZk01dkF3dENJVkFkekNsRXQ1NnZhaXVrX3RlZGZsQUN4VWpxREEwN1pmclpaOUpCSWRUSHEzQzczc3JJeEh2aFVOQzBNbEtqMmNUUks3VGNoOVVvNkJVcnY3VnBsVDBwak5oaVJmSnZHdjRtUlNhOE1qNnRiUnpjS0Fudk1tTWFnLVJyZnJib2RSTWR6S3pfUG83ZVAtRXFDaURHNF92Mw?oc=5"
+   "p": "Oil prices slump 6% to lowest since August on easing Iran war concerns (Business Standard)",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlZSR3NQZWlCMk5aQ3c1U3BURTNRMVV2Tlg0dDEyeUJ1OExtOXQ1b1RWWHllalhPQWxKc0hTdEk2dzEtSExfSVFkX0dhUHpVVm16RnBhU0NDQVRITDIwcjRXS0ZqTEVvbUlybDFaUnlacDhxNWlqd3BieE1jdFl2b3lPQkFaeVhPMjh4WTItbHEwdlMyS3BsT0ZYSEg5LWZKaUQ1b3BoYVVPZE9Nc0pRbGVHNk9SOFR3dThyTklvc1NuZDZzd1JQQnhKOGFPNVpWVUl1eGowei1VSFlXMTlrTNIB4AFBVV95cUxNWlZSR3NQZWlCMk5aQ3c1U3BURTNRMVV2Tlg0dDEyeUJ1OExtOXQ1b1RWWHllalhPQWxKc0hTdEk2dzEtSExfSVFkX0dhUHpVVm16RnBhU0NDQVRITDIwcjRXS0ZqTEVvbUlybDFaUnlacDhxNWlqd3BieE1jdFl2b3lPQkFaeVhPMjh4WTItbHEwdlMyS3BsT0ZYSEg5LWZKaUQ1b3BoYVVPZE9Nc0pRbGVHNk9SOFR3dThyTklvc1NuZDZzd1JQQnhKOGFPNVpWVUl1eGowei1VSFlXMTlrTA?oc=5"
   }
  ]
 }
