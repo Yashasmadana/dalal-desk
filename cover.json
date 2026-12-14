@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-13T10:47+05:30",
+ "updated": "2026-12-14T09:57+05:30",
  "issue": [
-  "Issue 34",
-  "Market close · Fri 11 Dec 2026"
+  "Issue 37",
+  "Market close · Mon 14 Dec 2026"
  ],
  "h1": [
-  "A good day for",
-  "Dalal Street."
+  "A quiet",
+  "session."
  ],
- "deck": "Nifty closed at 25,922 (▲ 0.79%) and Sensex at 84,605 (▲ 0.91%). Over the last five sessions Nifty is up 0.9%. Brent crude is near $83 a barrel and the rupee at 92.42 to the dollar.",
+ "deck": "Nifty closed at 25,912 (▼ 0.04%) and Sensex at 84,492 (▼ 0.13%). Over the last five sessions Nifty is down 0.0%. Brent crude is near $84 a barrel and the rupee at 92.31 to the dollar.",
  "stats": [
   {
-   "v": "84,605",
-   "l": "Sensex ▲ 0.91%, Fri 11 Dec"
+   "v": "84,492",
+   "l": "Sensex ▼ 0.13%, Mon 14 Dec"
   },
   {
-   "v": "25,922",
-   "l": "Nifty 50 ▲ 0.79%"
+   "v": "25,912",
+   "l": "Nifty 50 ▼ 0.04%"
   },
   {
-   "v": "+0.9%",
+   "v": "-0.0%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 53 rose and 27 fell. TMPV led the gainers (+3.35%), while DRREDDY fell the most (-3.47%). Bank Nifty ended ▲ 1.07%.",
-  "Across markets: Brent crude near $83 a barrel (-9.4% on the week), the rupee at 92.42 per dollar (stronger on the week), gold near $3,744 an ounce.",
-  "In the headlines: “India's $814 billion stock market comeback faces fresh tests in 2027” (Business Standard). “Oil prices slump 6% to lowest since August on easing Iran war concerns” (Business Standard).",
+  "Of the 80 large stocks this page tracks, 37 rose and 43 fell. SUNPHARMA led the gainers (+2.06%), while HEROMOTOCO fell the most (-5.16%). Bank Nifty ended ▼ 0.36%.",
+  "Across markets: Brent crude near $84 a barrel (-6.7% on the week), the rupee at 92.31 per dollar (stronger on the week), gold near $3,723 an ounce.",
+  "In the headlines: “Sensex Slips 27 Points & Nifty Defends 25,900 In Early Trade, Inflation Jitters And Crude Oil Prices Keep” (Free Press Journal). “'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran” (CNBC).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼9%",
-   "p": "Brent is down 9.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼7%",
+   "p": "Brent is down 6.7% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.42",
-   "p": "The rupee is at 92.42 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.31",
+   "p": "The rupee is at 92.31 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "Oil prices slump 6% to lowest since August on easing Iran war concerns (Business Standard)",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlZSR3NQZWlCMk5aQ3c1U3BURTNRMVV2Tlg0dDEyeUJ1OExtOXQ1b1RWWHllalhPQWxKc0hTdEk2dzEtSExfSVFkX0dhUHpVVm16RnBhU0NDQVRITDIwcjRXS0ZqTEVvbUlybDFaUnlacDhxNWlqd3BieE1jdFl2b3lPQkFaeVhPMjh4WTItbHEwdlMyS3BsT0ZYSEg5LWZKaUQ1b3BoYVVPZE9Nc0pRbGVHNk9SOFR3dThyTklvc1NuZDZzd1JQQnhKOGFPNVpWVUl1eGowei1VSFlXMTlrTNIB4AFBVV95cUxNWlZSR3NQZWlCMk5aQ3c1U3BURTNRMVV2Tlg0dDEyeUJ1OExtOXQ1b1RWWHllalhPQWxKc0hTdEk2dzEtSExfSVFkX0dhUHpVVm16RnBhU0NDQVRITDIwcjRXS0ZqTEVvbUlybDFaUnlacDhxNWlqd3BieE1jdFl2b3lPQkFaeVhPMjh4WTItbHEwdlMyS3BsT0ZYSEg5LWZKaUQ1b3BoYVVPZE9Nc0pRbGVHNk9SOFR3dThyTklvc1NuZDZzd1JQQnhKOGFPNVpWVUl1eGowei1VSFlXMTlrTA?oc=5"
+   "p": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (CNBC)",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQUx0Q2x5UnFKa0h5cDBEN2M3NktBT0RrVVJnR1VMdVB6S3lrcVNrXzBGRVJUZVdmYTF0cU9yQkJqcHo0QmFXRWhSbmgxQTY1bXJuQjdkQTVxOUdHVDV0aW9NWXN1S2pERVM0T2lrcDDSAXZBVV95cUxNbDlUZnA0VGVLaTJRLUVlWHBzeW1MRFRvR2NiZGV5RjJuWXppR3pqY2w5UWItanZPdjhQQk5YZGdueGNwNHFJN19GZzQ0Umx6Qno4MHMtSFNVRnhOaW9lT3ZaZVBDMEpSTkhJWTNBanBia2wwN3ZB?oc=5"
   }
  ]
 }
