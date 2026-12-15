@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-14T09:57+05:30",
+ "updated": "2026-12-15T16:23+05:30",
  "issue": [
-  "Issue 37",
-  "Market close · Mon 14 Dec 2026"
+  "Issue 38",
+  "Market close · Tue 15 Dec 2026"
  ],
  "h1": [
   "A quiet",
   "session."
  ],
- "deck": "Nifty closed at 25,912 (▼ 0.04%) and Sensex at 84,492 (▼ 0.13%). Over the last five sessions Nifty is down 0.0%. Brent crude is near $84 a barrel and the rupee at 92.31 to the dollar.",
+ "deck": "Nifty closed at 25,901 (▼ 0.12%) and Sensex at 84,489 (▼ 0.13%). Over the last five sessions Nifty is down 0.1%. Brent crude is near $82 a barrel and the rupee at 91.99 to the dollar.",
  "stats": [
   {
-   "v": "84,492",
-   "l": "Sensex ▼ 0.13%, Mon 14 Dec"
+   "v": "84,489",
+   "l": "Sensex ▼ 0.13%, Tue 15 Dec"
   },
   {
-   "v": "25,912",
-   "l": "Nifty 50 ▼ 0.04%"
+   "v": "25,901",
+   "l": "Nifty 50 ▼ 0.12%"
   },
   {
-   "v": "-0.0%",
+   "v": "-0.1%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 37 rose and 43 fell. SUNPHARMA led the gainers (+2.06%), while HEROMOTOCO fell the most (-5.16%). Bank Nifty ended ▼ 0.36%.",
-  "Across markets: Brent crude near $84 a barrel (-6.7% on the week), the rupee at 92.31 per dollar (stronger on the week), gold near $3,723 an ounce.",
-  "In the headlines: “Sensex Slips 27 Points & Nifty Defends 25,900 In Early Trade, Inflation Jitters And Crude Oil Prices Keep” (Free Press Journal). “'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran” (CNBC).",
+  "Of the 80 large stocks this page tracks, 38 rose and 41 fell. SUNPHARMA led the gainers (+2.59%), while GAIL fell the most (-7.08%). Bank Nifty ended ▼ 0.48%.",
+  "Across markets: Brent crude near $82 a barrel (-9.4% on the week), the rupee at 91.99 per dollar (stronger on the week), gold near $3,723 an ounce.",
+  "In the headlines: “Indian Stocks Fall on High Inflation, Weak Global Markets” (Rediff MoneyWiz). “Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion” (EnergyNow.com).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼7%",
-   "p": "Brent is down 6.7% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼9%",
+   "p": "Brent is down 9.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.31",
-   "p": "The rupee is at 92.31 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 91.99",
+   "p": "The rupee is at 91.99 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran (CNBC)",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQUx0Q2x5UnFKa0h5cDBEN2M3NktBT0RrVVJnR1VMdVB6S3lrcVNrXzBGRVJUZVdmYTF0cU9yQkJqcHo0QmFXRWhSbmgxQTY1bXJuQjdkQTVxOUdHVDV0aW9NWXN1S2pERVM0T2lrcDDSAXZBVV95cUxNbDlUZnA0VGVLaTJRLUVlWHBzeW1MRFRvR2NiZGV5RjJuWXppR3pqY2w5UWItanZPdjhQQk5YZGdueGNwNHFJN19GZzQ0Umx6Qno4MHMtSFNVRnhOaW9lT3ZaZVBDMEpSTkhJWTNBanBia2wwN3ZB?oc=5"
+   "p": "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion (EnergyNow.com)",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdS1Ea1puUkR4MDZodjZmbVhxVktINGk0c0M1WURZZ3UwMDlhOUZvZHpOaXFfQVBzQlZGR2Z5YVlpbjNCWEtfSS1MWHVxRUJBU0RnejEzaVZMbkhpWlNObzJwdE9SOFQwVHZaajVXX01QWTh6Y0tfa29ucG5xOXlvcFEwWDNfVzBEdHYxc0J1SmJPdnJzVzNkaEhKdVhqeTR3YWpEQkI4UlR3eHA4a2s3MUljRTdHd1BZeU9ZUEFtTnd1aURocEZiaU9EeFB5Q1dJ?oc=5"
   }
  ]
 }
