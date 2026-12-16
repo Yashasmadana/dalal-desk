@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:09+05:30",
+ "updated": "2026-12-17T03:20+05:30",
  "issue": [
   "Issue 39",
   "Market close · Wed 16 Dec 2026"
@@ -8,40 +8,40 @@
   "Sellers in",
   "control."
  ],
- "deck": "Nifty closed at 25,726 (▼ 0.79%) and Sensex at 83,901 (▼ 0.83%). Over the last five sessions Nifty is down 0.8%. Brent crude is near $82 a barrel and the rupee at 91.97 to the dollar.",
+ "deck": "Nifty closed at 25,667 (▼ 0.90%) and Sensex at 83,528 (▼ 1.10%). Over the last five sessions Nifty is down 0.1%. Brent crude is near $85 a barrel and the rupee at 92.09 to the dollar.",
  "stats": [
   {
-   "v": "83,901",
-   "l": "Sensex ▼ 0.83%, Wed 16 Dec"
+   "v": "83,528",
+   "l": "Sensex ▼ 1.10%, Wed 16 Dec"
   },
   {
-   "v": "25,726",
-   "l": "Nifty 50 ▼ 0.79%"
+   "v": "25,667",
+   "l": "Nifty 50 ▼ 0.90%"
   },
   {
-   "v": "-0.8%",
+   "v": "-0.1%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 27 rose and 53 fell. SBILIFE led the gainers (+2.31%), while HCLTECH fell the most (-3.87%). Bank Nifty ended ▼ 1.69%.",
-  "Across markets: Brent crude near $82 a barrel (-8.3% on the week), the rupee at 91.97 per dollar (stronger on the week), gold near $3,700 an ounce.",
-  "In the headlines: “Big trade breakthrough, no stock market rally: 10 reasons why Sensex, Nifty bulls aren't jumping with joy?” (The Economic Times). “India's current account deficit seen at 1.7% of GDP in FY27, may ease as oil prices fall: Reports” (India's News.Net).",
+  "Of the 80 large stocks this page tracks, 21 rose and 59 fell. POLICYBZR led the gainers (+2.16%), while HCLTECH fell the most (-4.37%). Bank Nifty ended ▼ 1.30%.",
+  "Across markets: Brent crude near $85 a barrel (-5.4% on the week), the rupee at 92.09 per dollar (stronger on the week), gold near $3,678 an ounce.",
+  "In the headlines: “Trade Setup For Dec 17: Short-Term Support Slips To 25,500; Will Nifty Bulls Bounce Back?” (شبكة تواصل الإخبارية). “Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks” (Reuters).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼8%",
-   "p": "Brent is down 8.3% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼5%",
+   "p": "Brent is down 5.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 91.97",
-   "p": "The rupee is at 91.97 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.09",
+   "p": "The rupee is at 92.09 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "India's current account deficit seen at 1.7% of GDP in FY27, may ease as oil prices fall: Reports (India's News.Net)",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVk1sWnoyYTlYTW9YSnlkcGZDU05yV0FudXZsNTB4dkdLSTNzMXRkRWZSMzgySk1GREtvS01Xek5nTWs5WTRxRHVvQ1pSX3lJeFhjWlF1Z2hqWFQ2ZlFZZl84WFdybmJ3Nm04cTBCZkFjVlMzX2xIdzhGVFhCU01jcjMxYThSVVRSd1pVNTJVNWJUNUROT2FHdU1zNUVCUzlUdkRualhRckpONGFiRWJrUDFQWFZXSWRheFQ3dWdIUS1ZYlNiV3NqcmV2RUsyQQ?oc=5"
+   "p": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks (Reuters)",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
   }
  ]
 }
