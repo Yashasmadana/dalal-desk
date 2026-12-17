@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-17T12:54+05:30",
+ "updated": "2026-12-18T00:00+05:30",
  "issue": [
   "Issue 40",
   "Market close · Thu 17 Dec 2026"
  ],
  "h1": [
-  "Three down days in a",
-  "row."
+  "Sellers in",
+  "control."
  ],
- "deck": "Nifty closed at 25,654 (▼ 0.05%) and Sensex at 83,474 (▼ 0.08%). Over the last five sessions Nifty is down 0.3%. Brent crude is near $86 a barrel and the rupee at 92.20 to the dollar.",
+ "deck": "Nifty closed at 25,660 (▼ 0.93%) and Sensex at 83,527 (▼ 1.10%). Over the last five sessions Nifty is down 1.1%. Brent crude is near $87 a barrel and the rupee at 92.28 to the dollar.",
  "stats": [
   {
-   "v": "83,474",
-   "l": "Sensex ▼ 0.08%, Thu 17 Dec"
+   "v": "83,527",
+   "l": "Sensex ▼ 1.10%, Thu 17 Dec"
   },
   {
-   "v": "25,654",
-   "l": "Nifty 50 ▼ 0.05%"
+   "v": "25,660",
+   "l": "Nifty 50 ▼ 0.93%"
   },
   {
-   "v": "-0.3%",
+   "v": "-1.1%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 42 rose and 38 fell. IDFCFIRSTB led the gainers (+3.30%), while BAJAJ-AUTO fell the most (-3.83%). Bank Nifty ended ▲ 0.46%.",
-  "Across markets: Brent crude near $86 a barrel (-4.4% on the week), the rupee at 92.20 per dollar (stronger on the week), gold near $3,701 an ounce.",
-  "In the headlines: “After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss” (Livemint). “COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?” (Reuters).",
+  "Of the 80 large stocks this page tracks, 34 rose and 46 fell. IDFCFIRSTB led the gainers (+2.92%), while INFY fell the most (-2.89%). Bank Nifty ended ▲ 0.52%.",
+  "Across markets: Brent crude near $87 a barrel (-3.1% on the week), the rupee at 92.28 per dollar (little changed on the week), gold near $3,734 an ounce.",
+  "In the headlines: “Sensex snaps three-day slide on buying in healthcare, bank stocks” (MillenniumPost). “Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff - How did top commodities perform in 2026?” (Dailyhunt).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼4%",
-   "p": "Brent is down 4.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼3%",
+   "p": "Brent is down 3.1% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.20",
-   "p": "The rupee is at 92.20 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.28",
+   "p": "The rupee is at 92.28 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? (Reuters)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5"
+   "p": "Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff - How did top commodities perform in 2026? (Dailyhunt)",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMDlTN25qZmlyN0VqU3Vjb1BkM2pfLUN3YkRKbFhwZ1ZxUElSOFhQM0t2eXJTdllMVE5wbzE4MlYyVnk0SzdXRTdnSGV6eGZwQ3R4UWc3blpqaUN0TFVLN0VSQ2d2V2hWck9Vb0JsZERRQnlYc1JjYld1VkdNSDBOblItWi1rb0Y1VzJLNkhIRU5xUlVlaW9OZEJmdGxmTUJSV1JQTmlGWXl3R2pFOGthM1hUQnpQTEtnUVRQWl9GejdMUFIwdlE4bktaYW9tSERFYWN2Q1NaVkFoMlY1TlJoXy1MQkdidERHbWlncXNYcHV0RmlVYjFwOHNnNU1uczNlM2lMWTREWmxKVGhVTTVobHp2V2VXTjFqcnJCRnpTenZHdw?oc=5"
   }
  ]
 }
