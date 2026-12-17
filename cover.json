@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-17T03:20+05:30",
+ "updated": "2026-12-17T12:54+05:30",
  "issue": [
-  "Issue 39",
-  "Market close · Wed 16 Dec 2026"
+  "Issue 40",
+  "Market close · Thu 17 Dec 2026"
  ],
  "h1": [
-  "Sellers in",
-  "control."
+  "Three down days in a",
+  "row."
  ],
- "deck": "Nifty closed at 25,667 (▼ 0.90%) and Sensex at 83,528 (▼ 1.10%). Over the last five sessions Nifty is down 0.1%. Brent crude is near $85 a barrel and the rupee at 92.09 to the dollar.",
+ "deck": "Nifty closed at 25,654 (▼ 0.05%) and Sensex at 83,474 (▼ 0.08%). Over the last five sessions Nifty is down 0.3%. Brent crude is near $86 a barrel and the rupee at 92.20 to the dollar.",
  "stats": [
   {
-   "v": "83,528",
-   "l": "Sensex ▼ 1.10%, Wed 16 Dec"
+   "v": "83,474",
+   "l": "Sensex ▼ 0.08%, Thu 17 Dec"
   },
   {
-   "v": "25,667",
-   "l": "Nifty 50 ▼ 0.90%"
+   "v": "25,654",
+   "l": "Nifty 50 ▼ 0.05%"
   },
   {
-   "v": "-0.1%",
+   "v": "-0.3%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 21 rose and 59 fell. POLICYBZR led the gainers (+2.16%), while HCLTECH fell the most (-4.37%). Bank Nifty ended ▼ 1.30%.",
-  "Across markets: Brent crude near $85 a barrel (-5.4% on the week), the rupee at 92.09 per dollar (stronger on the week), gold near $3,678 an ounce.",
-  "In the headlines: “Trade Setup For Dec 17: Short-Term Support Slips To 25,500; Will Nifty Bulls Bounce Back?” (شبكة تواصل الإخبارية). “Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks” (Reuters).",
+  "Of the 80 large stocks this page tracks, 42 rose and 38 fell. IDFCFIRSTB led the gainers (+3.30%), while BAJAJ-AUTO fell the most (-3.83%). Bank Nifty ended ▲ 0.46%.",
+  "Across markets: Brent crude near $86 a barrel (-4.4% on the week), the rupee at 92.20 per dollar (stronger on the week), gold near $3,701 an ounce.",
+  "In the headlines: “After 34% fall in 2026, small-cap textile stock skyrockets 14% today | What's driving the rally? Target, stop-loss” (Livemint). “COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?” (Reuters).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼5%",
-   "p": "Brent is down 5.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▼4%",
+   "p": "Brent is down 4.4% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
   },
   {
-   "h": "Rupee 92.09",
-   "p": "The rupee is at 92.09 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.20",
+   "p": "The rupee is at 92.20 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks (Reuters)",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
+   "p": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? (Reuters)",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5"
   }
  ]
 }
