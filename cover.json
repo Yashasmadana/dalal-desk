@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:16+05:30",
+ "updated": "2026-12-18T23:42+05:30",
  "issue": [
   "Issue 41",
   "Market close · Fri 18 Dec 2026"
@@ -8,40 +8,40 @@
   "The slide",
   "pauses."
  ],
- "deck": "Nifty closed at 25,726 (▲ 0.26%) and Sensex at 83,720 (▲ 0.16%). Over the last five sessions Nifty is down 0.8%. Brent crude is near $87 a barrel and the rupee at 92.33 to the dollar.",
+ "deck": "Nifty closed at 25,729 (▲ 0.27%) and Sensex at 83,912 (▲ 0.39%). Over the last five sessions Nifty is down 0.7%. Brent crude is near $88 a barrel and the rupee at 92.30 to the dollar.",
  "stats": [
   {
-   "v": "83,720",
-   "l": "Sensex ▲ 0.16%, Fri 18 Dec"
+   "v": "83,912",
+   "l": "Sensex ▲ 0.39%, Fri 18 Dec"
   },
   {
-   "v": "25,726",
-   "l": "Nifty 50 ▲ 0.26%"
+   "v": "25,729",
+   "l": "Nifty 50 ▲ 0.27%"
   },
   {
-   "v": "-0.8%",
+   "v": "-0.7%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 37 rose and 43 fell. SUNPHARMA led the gainers (+3.81%), while HCLTECH fell the most (-2.41%). Bank Nifty ended ▲ 0.39%.",
-  "Across markets: Brent crude near $87 a barrel (+3.2% on the week), the rupee at 92.33 per dollar (stronger on the week), gold near $3,691 an ounce.",
-  "In the headlines: “Mid Day Bell: Nifty Edges Higher as Consumer Durables Lead Gains” (scanx.trade). “India bonds sink further on oil spike, supply glut” (The Economic Times).",
+  "Of the 80 large stocks this page tracks, 52 rose and 28 fell. YESBANK led the gainers (+4.79%), while BHARTIARTL fell the most (-1.75%). Bank Nifty ended ▲ 0.52%.",
+  "Across markets: Brent crude near $88 a barrel (+3.9% on the week), the rupee at 92.30 per dollar (stronger on the week), gold near $3,677 an ounce.",
+  "In the headlines: “Mkts rise on buying in PSBs, healthcare stocks” (MillenniumPost). “The 39-km narrow stretch that punched above its weight in India's oil story” (The Economic Times).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▲3%",
-   "p": "Brent is up 3.2% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
+   "h": "Oil ▲4%",
+   "p": "Brent is up 3.9% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
-   "h": "Rupee 92.33",
-   "p": "The rupee is at 92.33 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.30",
+   "p": "The rupee is at 92.30 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "India bonds sink further on oil spike, supply glut (The Economic Times)",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFF3WklNLW5VUENNZ2pRenZoeXdZTHBKQXlhNFVOWVQ4dDQwb3VHZHl4d0dhS0g0UXFVVFVIdVhCZ1hVdFRCVEgycm5iNFJhZzJiazFsNkhWdVFxYjdhZnNaSTZLZ0JONElmeHE0bS1YRFZla1pGckgwOUxXNFFOYnJoSW1MTFV3UHlLUDctN04yZTh0c25vRE5neUZnQnBQcWdPTlRULXhrbDFTXzBBYjVJSXlpVExC0gG-AUFVX3lxTE1CbXlBSXJqWVVkRzkzcDNUcDB1eGxVaWRzTXVqZFV0c3NwSlhGM2hMTmFQOEZJMUt5Mm5GbnBFcGlvd2FqM0dCR1QtUTdlQzBTaG9VeE1oVlM3T0VhNk95dGQzTXp4WjZNeXlnRTMwYkZiRF9DWGpfMnpydU1VbFJMOFhhSTBKZDF6Q2FKQk1ZQ1F4NTcxT1prcGFUdllZOVU4NFFzcW5tNlZSV2ZnMmxvdy1QTC02Q1pYaXpEaXc?oc=5"
+   "p": "The 39-km narrow stretch that punched above its weight in India's oil story (The Economic Times)",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaVRlRXZmME45NXBEYnBQaEhoZUstV3Y3WFlWTnJRZXdZcWxGTjVadExVSGFLNGFmaGxIUkJhOEdoYzAtQ2w0dGs4N3lKbjlwdHAyWHpmR3oyVkhIZndjckNlbnE0ajlvZkhVRlhpbXFkcGp0MGJXRWxLc20waXJLdFpuVTRkQTZHbUtuS3RvQXNDRzdfOUNBakxhX2tUb1hLcTVxRGM4dXc4WXdpVkMxRHFqTDNBMWhrazYyaEQ3elF1SndvVzV5QzdkeGRvQ1pjRlRLdnQ3bEM5dmFOWlN2N19YUlpRZk9SLTUyalZJMFdmam05aVZsMlA2b0tZR1VzczAyM3RXQTV1cmhKT0Izd2VDRE1XQ2UtMm4xOE8tOUM5R29hVWpWRVV3aEFydlFhMDl4SUdCTm5zNUlQVEpVQmQtQVdXcV8tZzlqS0xiY9IB1AJBVV95cUxNNkIwaXpwaHBkaWlNS2hCdU5ta0xabjlyYTYyMTNDazZnYy1uMjVwNTl2a0tRRkhCY1I5ZlppdjRqQU9jSzFBbUgweXc5R3NlOVI1dE5RSkI4V2kzWUM0eDVMeHdvaFZDWXBRVjBGZmtFbWhkSS0wMnlnTlRQMnVLa3I1cGFqMXVCVzlGZl80bEFUMWhQbDdXUHZfeklJRUxYcDBqNXBDbUp4SDRNSjk5NVFrTlpVZTctcHgxdGdNa1diNHlkaXB4b3JLSlVSRkViZGZNQWRrR01Pb3hXelNVQ3NaZXM4UXpSd09IbGdxZ0tQYml6dHJCY09BYld6WGktQ21adzZFcWg3eEU4RG8zdzZqMGJHV3BCd1dwN1dfemR5Z1VrVzZndE10dFRkR09JZkFpd1BFbWVrVlpscllSMlo5MkZfc0JySDI3WXBQQ1V0ZGlU?oc=5"
   }
  ]
 }
