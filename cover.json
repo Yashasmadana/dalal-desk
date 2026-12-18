@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-18T00:00+05:30",
+ "updated": "2026-12-18T12:16+05:30",
  "issue": [
-  "Issue 40",
-  "Market close · Thu 17 Dec 2026"
+  "Issue 41",
+  "Market close · Fri 18 Dec 2026"
  ],
  "h1": [
-  "Sellers in",
-  "control."
+  "The slide",
+  "pauses."
  ],
- "deck": "Nifty closed at 25,660 (▼ 0.93%) and Sensex at 83,527 (▼ 1.10%). Over the last five sessions Nifty is down 1.1%. Brent crude is near $87 a barrel and the rupee at 92.28 to the dollar.",
+ "deck": "Nifty closed at 25,726 (▲ 0.26%) and Sensex at 83,720 (▲ 0.16%). Over the last five sessions Nifty is down 0.8%. Brent crude is near $87 a barrel and the rupee at 92.33 to the dollar.",
  "stats": [
   {
-   "v": "83,527",
-   "l": "Sensex ▼ 1.10%, Thu 17 Dec"
+   "v": "83,720",
+   "l": "Sensex ▲ 0.16%, Fri 18 Dec"
   },
   {
-   "v": "25,660",
-   "l": "Nifty 50 ▼ 0.93%"
+   "v": "25,726",
+   "l": "Nifty 50 ▲ 0.26%"
   },
   {
-   "v": "-1.1%",
+   "v": "-0.8%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 34 rose and 46 fell. IDFCFIRSTB led the gainers (+2.92%), while INFY fell the most (-2.89%). Bank Nifty ended ▲ 0.52%.",
-  "Across markets: Brent crude near $87 a barrel (-3.1% on the week), the rupee at 92.28 per dollar (little changed on the week), gold near $3,734 an ounce.",
-  "In the headlines: “Sensex snaps three-day slide on buying in healthcare, bank stocks” (MillenniumPost). “Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff - How did top commodities perform in 2026?” (Dailyhunt).",
+  "Of the 80 large stocks this page tracks, 37 rose and 43 fell. SUNPHARMA led the gainers (+3.81%), while HCLTECH fell the most (-2.41%). Bank Nifty ended ▲ 0.39%.",
+  "Across markets: Brent crude near $87 a barrel (+3.2% on the week), the rupee at 92.33 per dollar (stronger on the week), gold near $3,691 an ounce.",
+  "In the headlines: “Mid Day Bell: Nifty Edges Higher as Consumer Durables Lead Gains” (scanx.trade). “India bonds sink further on oil spike, supply glut” (The Economic Times).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼3%",
-   "p": "Brent is down 3.1% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "h": "Oil ▲3%",
+   "p": "Brent is up 3.2% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
-   "h": "Rupee 92.28",
-   "p": "The rupee is at 92.28 per dollar, little changed on the week."
+   "h": "Rupee 92.33",
+   "p": "The rupee is at 92.33 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
   },
   {
    "h": "World",
-   "p": "Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff - How did top commodities perform in 2026? (Dailyhunt)",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMDlTN25qZmlyN0VqU3Vjb1BkM2pfLUN3YkRKbFhwZ1ZxUElSOFhQM0t2eXJTdllMVE5wbzE4MlYyVnk0SzdXRTdnSGV6eGZwQ3R4UWc3blpqaUN0TFVLN0VSQ2d2V2hWck9Vb0JsZERRQnlYc1JjYld1VkdNSDBOblItWi1rb0Y1VzJLNkhIRU5xUlVlaW9OZEJmdGxmTUJSV1JQTmlGWXl3R2pFOGthM1hUQnpQTEtnUVRQWl9GejdMUFIwdlE4bktaYW9tSERFYWN2Q1NaVkFoMlY1TlJoXy1MQkdidERHbWlncXNYcHV0RmlVYjFwOHNnNU1uczNlM2lMWTREWmxKVGhVTTVobHp2V2VXTjFqcnJCRnpTenZHdw?oc=5"
+   "p": "India bonds sink further on oil spike, supply glut (The Economic Times)",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFF3WklNLW5VUENNZ2pRenZoeXdZTHBKQXlhNFVOWVQ4dDQwb3VHZHl4d0dhS0g0UXFVVFVIdVhCZ1hVdFRCVEgycm5iNFJhZzJiazFsNkhWdVFxYjdhZnNaSTZLZ0JONElmeHE0bS1YRFZla1pGckgwOUxXNFFOYnJoSW1MTFV3UHlLUDctN04yZTh0c25vRE5neUZnQnBQcWdPTlRULXhrbDFTXzBBYjVJSXlpVExC0gG-AUFVX3lxTE1CbXlBSXJqWVVkRzkzcDNUcDB1eGxVaWRzTXVqZFV0c3NwSlhGM2hMTmFQOEZJMUt5Mm5GbnBFcGlvd2FqM0dCR1QtUTdlQzBTaG9VeE1oVlM3T0VhNk95dGQzTXp4WjZNeXlnRTMwYkZiRF9DWGpfMnpydU1VbFJMOFhhSTBKZDF6Q2FKQk1ZQ1F4NTcxT1prcGFUdllZOVU4NFFzcW5tNlZSV2ZnMmxvdy1QTC02Q1pYaXpEaXc?oc=5"
   }
  ]
 }
