@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:42+05:30",
+ "updated": "2026-12-19T11:59+05:30",
  "issue": [
   "Issue 41",
   "Market close · Fri 18 Dec 2026"
@@ -8,11 +8,11 @@
   "The slide",
   "pauses."
  ],
- "deck": "Nifty closed at 25,729 (▲ 0.27%) and Sensex at 83,912 (▲ 0.39%). Over the last five sessions Nifty is down 0.7%. Brent crude is near $88 a barrel and the rupee at 92.30 to the dollar.",
+ "deck": "Nifty closed at 25,729 (▲ 0.27%) and Sensex at 83,654 (▲ 0.08%). Over the last five sessions Nifty is down 0.7%. Brent crude is near $88 a barrel and the rupee at 92.31 to the dollar.",
  "stats": [
   {
-   "v": "83,912",
-   "l": "Sensex ▲ 0.39%, Fri 18 Dec"
+   "v": "83,654",
+   "l": "Sensex ▲ 0.08%, Fri 18 Dec"
   },
   {
    "v": "25,729",
@@ -24,24 +24,24 @@
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 52 rose and 28 fell. YESBANK led the gainers (+4.79%), while BHARTIARTL fell the most (-1.75%). Bank Nifty ended ▲ 0.52%.",
-  "Across markets: Brent crude near $88 a barrel (+3.9% on the week), the rupee at 92.30 per dollar (stronger on the week), gold near $3,677 an ounce.",
-  "In the headlines: “Mkts rise on buying in PSBs, healthcare stocks” (MillenniumPost). “The 39-km narrow stretch that punched above its weight in India's oil story” (The Economic Times).",
+  "Of the 80 large stocks this page tracks, 52 rose and 28 fell. YESBANK led the gainers (+4.79%), while DABUR fell the most (-1.93%). Bank Nifty ended ▲ 0.52%.",
+  "Across markets: Brent crude near $88 a barrel (+6.2% on the week), the rupee at 92.31 per dollar (little changed on the week), gold near $3,678 an ounce.",
+  "In the headlines: “Is Santa rally a myth or reality? What Sensex data over past 10 years indicate” (The Economic Times). “Strait of Hormuz Faces 200 Shipping Attacks Since Iran War” (newsalert.com.pk).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▲4%",
-   "p": "Brent is up 3.9% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
+   "h": "Oil ▲6%",
+   "p": "Brent is up 6.2% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
-   "h": "Rupee 92.30",
-   "p": "The rupee is at 92.30 per dollar, stronger than a week ago. A firmer rupee eases import costs and tends to steady foreign investors."
+   "h": "Rupee 92.31",
+   "p": "The rupee is at 92.31 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "The 39-km narrow stretch that punched above its weight in India's oil story (The Economic Times)",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaVRlRXZmME45NXBEYnBQaEhoZUstV3Y3WFlWTnJRZXdZcWxGTjVadExVSGFLNGFmaGxIUkJhOEdoYzAtQ2w0dGs4N3lKbjlwdHAyWHpmR3oyVkhIZndjckNlbnE0ajlvZkhVRlhpbXFkcGp0MGJXRWxLc20waXJLdFpuVTRkQTZHbUtuS3RvQXNDRzdfOUNBakxhX2tUb1hLcTVxRGM4dXc4WXdpVkMxRHFqTDNBMWhrazYyaEQ3elF1SndvVzV5QzdkeGRvQ1pjRlRLdnQ3bEM5dmFOWlN2N19YUlpRZk9SLTUyalZJMFdmam05aVZsMlA2b0tZR1VzczAyM3RXQTV1cmhKT0Izd2VDRE1XQ2UtMm4xOE8tOUM5R29hVWpWRVV3aEFydlFhMDl4SUdCTm5zNUlQVEpVQmQtQVdXcV8tZzlqS0xiY9IB1AJBVV95cUxNNkIwaXpwaHBkaWlNS2hCdU5ta0xabjlyYTYyMTNDazZnYy1uMjVwNTl2a0tRRkhCY1I5ZlppdjRqQU9jSzFBbUgweXc5R3NlOVI1dE5RSkI4V2kzWUM0eDVMeHdvaFZDWXBRVjBGZmtFbWhkSS0wMnlnTlRQMnVLa3I1cGFqMXVCVzlGZl80bEFUMWhQbDdXUHZfeklJRUxYcDBqNXBDbUp4SDRNSjk5NVFrTlpVZTctcHgxdGdNa1diNHlkaXB4b3JLSlVSRkViZGZNQWRrR01Pb3hXelNVQ3NaZXM4UXpSd09IbGdxZ0tQYml6dHJCY09BYld6WGktQ21adzZFcWg3eEU4RG8zdzZqMGJHV3BCd1dwN1dfemR5Z1VrVzZndE10dFRkR09JZkFpd1BFbWVrVlpscllSMlo5MkZfc0JySDI3WXBQQ1V0ZGlU?oc=5"
+   "p": "Strait of Hormuz Faces 200 Shipping Attacks Since Iran War (newsalert.com.pk)",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9US0VVWmFLR1V2S0loYUlneVp6SHZKMjgxZUdSQzVrMEpDb1dJSjRFZ29Zbk1XUjZnOWpYVTltRVotQVRKWi1ia3VSemZFcExMeHgyNktNandGSzYzaUxySzMtRDJwdkkxcjg4cUJFdkFlYWF1ZWd0TUlqbUM?oc=5"
   }
  ]
 }
