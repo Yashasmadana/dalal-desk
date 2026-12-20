@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:13+05:30",
+ "updated": "2026-12-20T12:06+05:30",
  "issue": [
   "Issue 41",
   "Market close · Fri 18 Dec 2026"
@@ -25,14 +25,14 @@
  ],
  "story": [
   "Of the 80 large stocks this page tracks, 52 rose and 28 fell. YESBANK led the gainers (+4.79%), while BHARTIARTL fell the most (-1.75%). Bank Nifty ended ▲ 0.52%.",
-  "Across markets: Brent crude near $88 a barrel (+6.2% on the week), the rupee at 92.31 per dollar (little changed on the week), gold near $3,678 an ounce.",
-  "In the headlines: “Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule” (Livemint). “Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor” (New York Post).",
+  "Across markets: Brent crude near $88 a barrel (+3.6% on the week), the rupee at 92.31 per dollar (little changed on the week), gold near $3,678 an ounce.",
+  "In the headlines: “Share Market News: Nifty 50 Outlook & Prediction” (Liquide Blog). “Iran Warns US of Greater Risks to American Troops if War Resumes; Oil Tankers Catch Fire in Strait of Hormuz” (Hindusthan Samachar English).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▲6%",
-   "p": "Brent is up 6.2% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
+   "h": "Oil ▲4%",
+   "p": "Brent is up 3.6% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
    "h": "Rupee 92.31",
@@ -40,8 +40,8 @@
   },
   {
    "h": "World",
-   "p": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor (New York Post)",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5"
+   "p": "Iran Warns US of Greater Risks to American Troops if War Resumes; Oil Tankers Catch Fire in Strait of Hormuz (Hindusthan Samachar English)",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQXzZ4MXB3SFRfZFkxS0ZrRFpmUlVqRFQxQi1YZS1ycGFEU1pXOVg2UmloekhGREk5clQ0Zl9aWGNSaHlDNVFsNVhFUmFISVAyNk5lU1lSdUVaSnU3Z0E2Q3ZmVjMxSFp1MjJucmFOUU5JSVhuanIwakRwVnVNX3R1a1lUMFo3REtr?oc=5"
   }
  ]
 }
