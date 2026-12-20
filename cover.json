@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:06+05:30",
+ "updated": "2026-12-20T23:20+05:30",
  "issue": [
   "Issue 41",
   "Market close · Fri 18 Dec 2026"
@@ -8,7 +8,7 @@
   "The slide",
   "pauses."
  ],
- "deck": "Nifty closed at 25,729 (▲ 0.27%) and Sensex at 83,654 (▲ 0.08%). Over the last five sessions Nifty is down 0.7%. Brent crude is near $88 a barrel and the rupee at 92.31 to the dollar.",
+ "deck": "Nifty closed at 25,729 (▲ 0.27%) and Sensex at 83,654 (▲ 0.08%). Over the last five sessions Nifty is down 0.7%. Brent crude is near $88 a barrel and the rupee at 92.30 to the dollar.",
  "stats": [
   {
    "v": "83,654",
@@ -25,8 +25,8 @@
  ],
  "story": [
   "Of the 80 large stocks this page tracks, 52 rose and 28 fell. YESBANK led the gainers (+4.79%), while BHARTIARTL fell the most (-1.75%). Bank Nifty ended ▲ 0.52%.",
-  "Across markets: Brent crude near $88 a barrel (+3.6% on the week), the rupee at 92.31 per dollar (little changed on the week), gold near $3,678 an ounce.",
-  "In the headlines: “Share Market News: Nifty 50 Outlook & Prediction” (Liquide Blog). “Iran Warns US of Greater Risks to American Troops if War Resumes; Oil Tankers Catch Fire in Strait of Hormuz” (Hindusthan Samachar English).",
+  "Across markets: Brent crude near $88 a barrel (+3.6% on the week), the rupee at 92.30 per dollar (little changed on the week), gold near $3,678 an ounce.",
+  "In the headlines: “Trade Setup For Dec 21: Nifty Stuck In Tight Tug-Of-War Range; Can Bulls Hit 26,100?” (NDTV Profit). “Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise?” (The Financial Express).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
@@ -35,13 +35,13 @@
    "p": "Brent is up 3.6% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
-   "h": "Rupee 92.31",
-   "p": "The rupee is at 92.31 per dollar, little changed on the week."
+   "h": "Rupee 92.30",
+   "p": "The rupee is at 92.30 per dollar, little changed on the week."
   },
   {
    "h": "World",
-   "p": "Iran Warns US of Greater Risks to American Troops if War Resumes; Oil Tankers Catch Fire in Strait of Hormuz (Hindusthan Samachar English)",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQXzZ4MXB3SFRfZFkxS0ZrRFpmUlVqRFQxQi1YZS1ycGFEU1pXOVg2UmloekhGREk5clQ0Zl9aWGNSaHlDNVFsNVhFUmFISVAyNk5lU1lSdUVaSnU3Z0E2Q3ZmVjMxSFp1MjJucmFOUU5JSVhuanIwakRwVnVNX3R1a1lUMFo3REtr?oc=5"
+   "p": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise? (The Financial Express)",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5"
   }
  ]
 }
