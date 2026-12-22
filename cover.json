@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-22T03:14+05:30",
+ "updated": "2026-12-22T13:08+05:30",
  "issue": [
-  "Issue 44",
-  "Market close · Mon 21 Dec 2026"
+  "Issue 45",
+  "Market close · Tue 22 Dec 2026"
  ],
  "h1": [
-  "The slide",
-  "pauses."
+  "Sellers in",
+  "control."
  ],
- "deck": "Nifty closed at 25,563 (▼ 0.65%) and Sensex at 83,166 (▼ 0.58%). Over the last five sessions Nifty is down 0.7%. Brent crude is near $89 a barrel and the rupee at 92.36 to the dollar.",
+ "deck": "Nifty closed at 25,285 (▼ 1.09%) and Sensex at 82,278 (▼ 1.20%). Over the last five sessions Nifty is down 2.4%. Brent crude is near $88 a barrel and the rupee at 92.59 to the dollar.",
  "stats": [
   {
-   "v": "83,166",
-   "l": "Sensex ▼ 0.58%, Mon 21 Dec"
+   "v": "82,278",
+   "l": "Sensex ▼ 1.20%, Tue 22 Dec"
   },
   {
-   "v": "25,563",
-   "l": "Nifty 50 ▼ 0.65%"
+   "v": "25,285",
+   "l": "Nifty 50 ▼ 1.09%"
   },
   {
-   "v": "-0.7%",
+   "v": "-2.4%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 19 rose and 61 fell. HAL led the gainers (+3.61%), while ADANIENT fell the most (-5.03%). Bank Nifty ended ▼ 1.57%.",
-  "Across markets: Brent crude near $89 a barrel (+4.7% on the week), the rupee at 92.36 per dollar (little changed on the week), gold near $3,634 an ounce.",
-  "In the headlines: “Sensex Recovers 640 Points From Day’s Low, Nifty Ends Lower For Third Straight Session” (TradingView). “Marco Rubio says U.S. no closer to resolving Iran war as tankers burn” (Quartz).",
+  "Of the 80 large stocks this page tracks, 2 rose and 78 fell. TITAN led the gainers (+0.62%), while OIL fell the most (-4.33%). Bank Nifty ended ▼ 1.37%.",
+  "Across markets: Brent crude near $88 a barrel (+6.4% on the week), the rupee at 92.59 per dollar (weaker on the week), gold near $3,614 an ounce.",
+  "In the headlines: “Why Market Is Down Today ? Sensex Falls Over 870 Points” (Dalal Street Investment Journal). “2 more violating tankers catch fire in Hormuz after mines hit” (نورنیوز).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▲5%",
-   "p": "Brent is up 4.7% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
+   "h": "Oil ▲6%",
+   "p": "Brent is up 6.4% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
-   "h": "Rupee 92.36",
-   "p": "The rupee is at 92.36 per dollar, little changed on the week."
+   "h": "Rupee 92.59",
+   "p": "The rupee is at 92.59 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "Marco Rubio says U.S. no closer to resolving Iran war as tankers burn (Quartz)",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96Qi1rOGNOMDRqNnVxamdnTGVhSTlCU0d4WXpYRm1hSlRKdldEZ0w4eDc2RVM2NEk5U1RGZndjZnlqMWx5QkcwbVZTN05zdm4xLWprZ2JraUJRRGtHbVpSVzlqMzV2ZEZJVF9NYXUxanhBQXR0Nnlwdw?oc=5"
+   "p": "2 more violating tankers catch fire in Hormuz after mines hit (نورنیوز)",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONTZRaGdmZWJhOWRFaUNKRk9TeFA4Rm9ZNzBHWU1GaGx2OUZPT2tYc2VzRm5yMEY5UWJXYWFYQlVRYTNHeUVoYmF5dlptcXdrNXg3WFNISzE4R2twblFVSFY0dG9RY1lnWDMtcnV2Nkdremx0Q01ub0c1TmVBSzh2M0ZMbHZKZ016TDI0TUlRWkhyOWFjT3c3U3d0OHI?oc=5"
   }
  ]
 }
