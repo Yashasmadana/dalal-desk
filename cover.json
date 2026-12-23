@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-23T12:53+05:30",
+ "updated": "2026-12-24T01:08+05:30",
  "issue": [
   "Issue 46",
   "Market close · Wed 23 Dec 2026"
  ],
  "h1": [
-  "A quiet",
-  "session."
+  "Sellers in",
+  "control."
  ],
- "deck": "Nifty closed at 25,443 (▼ 0.47%) and Sensex at 82,830 (▼ 0.54%). Over the last five sessions Nifty is down 1.8%. Brent crude is near $90 a barrel and the rupee at 92.83 to the dollar.",
+ "deck": "Nifty closed at 25,526 (▼ 0.79%) and Sensex at 82,815 (▼ 0.56%). Over the last five sessions Nifty is down 1.4%. Brent crude is near $88 a barrel and the rupee at 92.83 to the dollar.",
  "stats": [
   {
-   "v": "82,830",
-   "l": "Sensex ▼ 0.54%, Wed 23 Dec"
+   "v": "82,815",
+   "l": "Sensex ▼ 0.56%, Wed 23 Dec"
   },
   {
-   "v": "25,443",
-   "l": "Nifty 50 ▼ 0.47%"
+   "v": "25,526",
+   "l": "Nifty 50 ▼ 0.79%"
   },
   {
-   "v": "-1.8%",
+   "v": "-1.4%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 30 rose and 48 fell. CIPLA led the gainers (+2.37%), while TECHM fell the most (-2.67%). Bank Nifty ended ▼ 0.23%.",
-  "Across markets: Brent crude near $90 a barrel (+4.2% on the week), the rupee at 92.83 per dollar (weaker on the week), gold near $3,608 an ounce.",
-  "In the headlines: “Sensex, Nifty Open Lower as Rising Crude Prices and Foreign Fund Outflows Weigh” (Deshabhimani). “Second violating oil tanker catches fire east of Hormuz” (Mehr News Agency).",
+  "Of the 80 large stocks this page tracks, 42 rose and 38 fell. CIPLA led the gainers (+3.38%), while ADANIGREEN fell the most (-3.67%). Bank Nifty ended ▼ 1.44%.",
+  "Across markets: Brent crude near $88 a barrel (+2.6% on the week), the rupee at 92.83 per dollar (weaker on the week), gold near $3,620 an ounce.",
+  "In the headlines: “Trade Setup For Dec 24: Nifty Holds 25,400 As Bulls Eye Comeback; Buy The Dip Or Wait?” (NDTV Profit). “Oil prices drop about 3% after Trump rules out immediate military action against Iran” (Reuters).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▲4%",
-   "p": "Brent is up 4.2% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
+   "h": "Oil ▲3%",
+   "p": "Brent is up 2.6% in a week. India imports most of its crude, so costlier oil can push up inflation, weigh on the rupee and squeeze margins for oil users."
   },
   {
    "h": "Rupee 92.83",
@@ -40,8 +40,8 @@
   },
   {
    "h": "World",
-   "p": "Second violating oil tanker catches fire east of Hormuz (Mehr News Agency)",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1B6SGV4VFk5R3FIZUJXSWk5OU9qYVV3VWtPellQSU9RTlNYRmxuRHhfa3c1WXF5VmE5ODZqTXVRNkdrZWpBTXJtdFhfT0YwU1BqclFtN1IwSW5EN2ItZ21QQ1o5eF9zYk5rUGFNYXZoTHBxQXl2czFvWHF0YmFSVUd5b0lvMGZ3UjEyczVRVkhIS3Y2YWc?oc=5"
+   "p": "Oil prices drop about 3% after Trump rules out immediate military action against Iran (Reuters)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
   }
  ]
 }
