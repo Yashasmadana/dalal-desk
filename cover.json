@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:00+05:30",
+ "updated": "2026-12-25T01:05+05:30",
  "issue": [
   "Issue 47",
   "Market close · Thu 24 Dec 2026"
@@ -8,40 +8,40 @@
   "Sellers in",
   "control."
  ],
- "deck": "Nifty closed at 25,312 (▼ 0.84%) and Sensex at 82,317 (▼ 0.78%). Over the last five sessions Nifty is down 1.4%. Brent crude is near $88 a barrel and the rupee at 92.81 to the dollar.",
+ "deck": "Nifty closed at 25,280 (▼ 0.96%) and Sensex at 82,141 (▼ 0.99%). Over the last five sessions Nifty is down 0.5%. Brent crude is near $88 a barrel and the rupee at 92.83 to the dollar.",
  "stats": [
   {
-   "v": "82,317",
-   "l": "Sensex ▼ 0.78%, Thu 24 Dec"
+   "v": "82,141",
+   "l": "Sensex ▼ 0.99%, Thu 24 Dec"
   },
   {
-   "v": "25,312",
-   "l": "Nifty 50 ▼ 0.84%"
+   "v": "25,280",
+   "l": "Nifty 50 ▼ 0.96%"
   },
   {
-   "v": "-1.4%",
+   "v": "-0.5%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 16 rose and 64 fell. YESBANK led the gainers (+9.37%), while TECHM fell the most (-3.34%). Bank Nifty ended ▲ 0.25%.",
-  "Across markets: Brent crude near $88 a barrel (-2.1% on the week), the rupee at 92.81 per dollar (weaker on the week), gold near $3,667 an ounce.",
-  "In the headlines: “Sensex Falls 634 Points, Nifty 50 Trades Below 25,350; Bharti Airtel and Tech Mahindra Lead Losses” (Dalal Street Investment Journal). “Fed Delivers Two 2026 Rate Hikes as Iran War Oil Shock Forces Hawkish Turn” (BigGo Finance).",
+  "Of the 80 large stocks this page tracks, 16 rose and 64 fell. YESBANK led the gainers (+6.61%), while PAYTM fell the most (-3.91%). Bank Nifty ended ▲ 0.38%.",
+  "Across markets: Brent crude near $88 a barrel (-1.6% on the week), the rupee at 92.83 per dollar (weaker on the week), gold near $3,647 an ounce.",
+  "In the headlines: “Markets fall nearly 2% this week as global cues sour investor sentiment” (Business Standard). “Shafaq News..Iran: 12 vessels hit mines near Hormuz in 2 days” (شفق نيوز).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
    "h": "Oil ▼2%",
-   "p": "Brent is down 2.1% in a week. India imports most of its crude, so cheaper oil eases inflation, supports the rupee and helps oil users."
+   "p": "Brent moved -1.6% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
   },
   {
-   "h": "Rupee 92.81",
-   "p": "The rupee is at 92.81 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.83",
+   "p": "The rupee is at 92.83 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "Fed Delivers Two 2026 Rate Hikes as Iran War Oil Shock Forces Hawkish Turn (BigGo Finance)",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hb3hKdEwteGpaZTNETnJrcmRvN2k4cFlZZWFueE1uZTh0VUQ2eDZfelhrSHBZak42SjJhZ1F6UEMyQnYwWE9UcEtyXzg3Y1M4U2JZR0kxLXRBcXJHSXpFQkswZlNrb2haZXZ1OFhxalR4UU9yUmc?oc=5"
+   "p": "Shafaq News..Iran: 12 vessels hit mines near Hormuz in 2 days (شفق نيوز)",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmlBNHBIWFhOcHlyUkx6MDBVQ3FGZTgwNmlZOXRtTWliQlBld2JlMzI0dUFKVTVqX0VRbmFrcmxzYlU5eC11WWpiNmZDeXdZVV8tR1NjcXE3dnpoZlBrVW1lalQxQVg2VVhzV1VHNnNORkF2YTY1cGdUak80Q0ZPVg?oc=5"
   }
  ]
 }
