@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:05+05:30",
+ "updated": "2026-12-25T13:15+05:30",
  "issue": [
   "Issue 47",
   "Market close · Thu 24 Dec 2026"
@@ -8,7 +8,7 @@
   "Sellers in",
   "control."
  ],
- "deck": "Nifty closed at 25,280 (▼ 0.96%) and Sensex at 82,141 (▼ 0.99%). Over the last five sessions Nifty is down 0.5%. Brent crude is near $88 a barrel and the rupee at 92.83 to the dollar.",
+ "deck": "Nifty closed at 25,280 (▼ 0.96%) and Sensex at 82,141 (▼ 0.99%). Over the last five sessions Nifty is down 1.5%. Brent crude is near $88 a barrel and the rupee at 92.93 to the dollar.",
  "stats": [
   {
    "v": "82,141",
@@ -19,29 +19,29 @@
    "l": "Nifty 50 ▼ 0.96%"
   },
   {
-   "v": "-0.5%",
+   "v": "-1.5%",
    "l": "Nifty over the last 5 sessions"
   }
  ],
  "story": [
-  "Of the 80 large stocks this page tracks, 16 rose and 64 fell. YESBANK led the gainers (+6.61%), while PAYTM fell the most (-3.91%). Bank Nifty ended ▲ 0.38%.",
-  "Across markets: Brent crude near $88 a barrel (-1.6% on the week), the rupee at 92.83 per dollar (weaker on the week), gold near $3,647 an ounce.",
-  "In the headlines: “Markets fall nearly 2% this week as global cues sour investor sentiment” (Business Standard). “Shafaq News..Iran: 12 vessels hit mines near Hormuz in 2 days” (شفق نيوز).",
+  "Of the 80 large stocks this page tracks, 16 rose and 64 fell. YESBANK led the gainers (+6.61%), while PAYTM fell the most (-3.91%). Bank Nifty ended ▼ 0.02%.",
+  "Across markets: Brent crude near $88 a barrel (+1.3% on the week), the rupee at 92.93 per dollar (weaker on the week), gold near $3,647 an ounce.",
+  "In the headlines: “Indian stock markets to remain closed for Christmas” (Telangana Today). “Iran-US War Live News: Two Indian Sailors Missing After Projectile Strikes Oil Tanker Off Oman, Gulf Of Oman Attack Raises Fresh Fears Over Shipping Security Near Strait Of Hormuz” (The Sunday Guardian).",
   "One session says little about the long run. Oil, the Iran war and foreign flows remain the big swing factors."
  ],
  "drivers": [
   {
-   "h": "Oil ▼2%",
-   "p": "Brent moved -1.6% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
+   "h": "Oil ▲1%",
+   "p": "Brent moved +1.3% over the week, fairly steady. Oil remains a key swing factor for inflation and the rupee."
   },
   {
-   "h": "Rupee 92.83",
-   "p": "The rupee is at 92.83 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
+   "h": "Rupee 92.93",
+   "p": "The rupee is at 92.93 per dollar, weaker than a week ago. A weak rupee helps exporters like IT but raises import costs."
   },
   {
    "h": "World",
-   "p": "Shafaq News..Iran: 12 vessels hit mines near Hormuz in 2 days (شفق نيوز)",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmlBNHBIWFhOcHlyUkx6MDBVQ3FGZTgwNmlZOXRtTWliQlBld2JlMzI0dUFKVTVqX0VRbmFrcmxzYlU5eC11WWpiNmZDeXdZVV8tR1NjcXE3dnpoZlBrVW1lalQxQVg2VVhzV1VHNnNORkF2YTY1cGdUak80Q0ZPVg?oc=5"
+   "p": "Iran-US War Live News: Two Indian Sailors Missing After Projectile Strikes Oil Tanker Off Oman, Gulf Of Oman Attack Raises Fresh Fears Over Shipping Security Near Strait Of Hormuz (The Sunday Guardian)",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZDM0ZEYxRWtkcDNGbUh3aE1nQ3lWUmFDd1JMWmEyNTNqR3ZfakloaXZzaXNHcElqU1Y4TGtabjR6MUJNUjBubHQ3TWN4OUMzaW1SellmbXY5SG5xdG9tTjc4Z3BXOGFzVTRSc3lzVXdBYm9rdkRaeHhEYU9zZXc2cWlCZlhpQ3FySzRvdGhBal8tVGZXMGxwVHJwZ1FhSWRWX3JBMmNSMmFPVE5GcmZvdWtnTlc0WTl3UTNESkZrUWZCRGFUS0VpS1JRN09RSU5qRm5IbVZHZHlpN3JuYU9JTEViTkREbmlCT1piVnhUc3VuMkpSR2hpNVZmTnRmOHdhU3EwZHZHT0lRTTNQODUtVHFHa25wUF9Cc1lHOEt0MEpZRG1udU8yM3JoU19MQm9qQXZsZmVyQ2pWTENjSnp1WEk0VXlxYnFRRk10T1VIOEw2VmfSAdgCQVVfeXFMTk9hcno5ekdaWUdMaDF2ZWVwallHM1J6UUlIbTFKLUtSbW80cHhCZDVlUmdlNlFEYkF5MG5RcnROR09wMEFIaTk4MTkxU1F2bFdTZkZOZFdqbXFNV0RzMnhrN1NxdUZQemZ6VkVnTl85S1hEdE9iYkdWTHVKSkRWbFNrOXI5bmtmOHZRb0FfaENWQW5NSkdYVE5pTW9STFU3SUFldWxsdXRUSmtwWTJSM25ad1pXWEE1M0JFcTZYZldoMUxkbEktNlV6QTMxR2p2dnRrellfOGt5UzB4YXdnUWd2WmhXQno4dzQzWmdWNmF1UFp1NlhURDU1SnJVRWEyVkctVUd6VTN3bjlwVGZfeDV4aVVJLWxnbUllRGU0RGxrU0RvWmFMZEtjREVjUE5GQVA3eHFQeVBjNk4wUXRZZnZpX0RVelgzU3Bra0pyV182Ymk1NUhod1E?oc=5"
   }
  ]
 }
